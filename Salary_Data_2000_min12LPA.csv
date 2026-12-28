@@ -1,0 +1,2001 @@
+Age,Gender,Education Level,Job Title,Years of Experience,Salary
+36.0,Female,Bachelor's,Administrative Assistant,8.0,1527000.0
+40.0,Female,Master's,Data Analyst,13.0,2313000.0
+39.0,Female,Bachelor's,Recruiter,11.0,2138000.0
+27.0,Male,Bachelor's,Junior Operations Analyst,0.0,1309000.0
+27.0,Male,Bachelor's,Technical Writer,3.0,1505000.0
+48.0,Female,Master's,Human Resources Director,20.0,4473000.0
+50.0,Female,Bachelor's,Customer Service Manager,21.0,3098000.0
+24.0,Male,Bachelor's,Junior Business Development Associate,0.0,1222000.0
+45.0,Male,Bachelor's,IT Manager,17.0,3011000.0
+48.0,Male,Master's,Director of Operations,21.0,4473000.0
+35.0,Male,Bachelor's,Senior Project Coordinator,9.0,2618000.0
+37.0,Male,Bachelor's,Senior Operations Manager,8.0,2553000.0
+44.0,Male,Bachelor's,Senior Software Engineer,12.0,3164000.0
+23.0,Male,Bachelor's,Junior Developer,0.0,1353000.0
+29.0,Female,Bachelor's,Junior Sales Representative,2.0,1418000.0
+34.0,Male,Bachelor's,Junior Marketing Specialist,7.0,2182000.0
+31.0,Female,Bachelor's,Junior Marketing Manager,3.0,1811000.0
+30.0,Female,Bachelor's,Junior Marketing Manager,4.0,1636000.0
+43.0,Female,Master's,Senior Human Resources Manager,13.0,3949000.0
+27.0,Male,Bachelor's,Technical Writer,2.0,1527000.0
+38.0,Male,Bachelor's,Customer Service Manager,12.0,2225000.0
+49.0,Female,Bachelor's,Operations Manager,20.0,3600000.0
+28.0,Male,Bachelor's,Junior Business Development Associate,2.0,1418000.0
+33.0,Male,Bachelor's,Junior Marketing Specialist,6.0,2116000.0
+47.0,Male,Master's,Director of Finance,20.0,4276000.0
+36.0,Male,Bachelor's,Senior Business Analyst,8.0,2618000.0
+24.0,Female,Bachelor's,Junior Marketing Analyst,1.5,1309000.0
+50.0,Female,Master's,Director of Finance,19.0,4473000.0
+38.0,Female,Bachelor's,Senior Project Manager,9.0,3120000.0
+32.0,Male,Bachelor's,Junior Sales Representative,3.0,1571000.0
+39.0,Male,Master's,Senior IT Consultant,9.0,2727000.0
+35.0,Female,Bachelor's,Junior Marketing Analyst,7.0,2029000.0
+40.0,Female,Bachelor's,Senior Marketing Coordinator,9.0,2400000.0
+21.0,Female,Bachelor's,Junior Project Manager,0.0,1418000.0
+42.0,Female,Master's,Creative Director,15.0,3120000.0
+27.0,Male,Bachelor's,Junior Financial Analyst,1.0,1375000.0
+49.0,Female,Master's,Senior HR Manager,20.0,4167000.0
+41.0,Male,Master's,Strategy Consultant,13.0,3382000.0
+38.0,Male,Bachelor's,Senior Marketing Analyst,9.0,2945000.0
+32.0,Female,Bachelor's,Accountant,6.0,1789000.0
+40.0,Female,Master's,Senior Human Resources Specialist,13.0,3382000.0
+35.0,Female,Bachelor's,Administrative Assistant,8.0,1593000.0
+38.0,Male,Bachelor's,Customer Service Manager,11.0,2051000.0
+28.0,Female,Bachelor's,Junior Designer,1.0,1396000.0
+28.0,Male,Bachelor's,Junior Software Engineer,2.0,1418000.0
+33.0,Male,Bachelor's,Junior Software Developer,5.0,1636000.0
+34.0,Male,Bachelor's,Junior Financial Analyst,4.0,1876000.0
+43.0,Female,PhD,Senior Marketing Manager,18.0,3993000.0
+41.0,Female,Bachelor's,Event Coordinator,14.0,1855000.0
+21.0,Female,Bachelor's,Junior Project Manager,0.5,1396000.0
+34.0,Female,Master's,Senior Financial Advisor,5.0,2596000.0
+21.0,Male,Bachelor's,Junior Business Analyst,0.0,1331000.0
+37.0,Female,Bachelor's,Senior Business Analyst,8.0,2705000.0
+32.0,Male,Master's,Senior Software Engineer,6.0,2727000.0
+34.0,Male,Bachelor's,Junior Product Manager,6.0,1964000.0
+28.0,Male,Bachelor's,Technical Support Specialist,2.0,1418000.0
+30.0,Female,Bachelor's,Digital Content Producer,3.0,1636000.0
+37.0,Female,Master's,Digital Marketing Manager,8.0,2225000.0
+43.0,Male,Bachelor's,Senior Project Manager,16.0,3600000.0
+36.0,Female,Bachelor's,Senior Marketing Specialist,8.0,2400000.0
+38.0,Male,Master's,Senior Software Architect,10.0,3229000.0
+34.0,Male,Bachelor's,Junior Financial Analyst,4.0,1767000.0
+37.0,Female,Bachelor's,Senior Human Resources Coordinator,9.0,2116000.0
+39.0,Female,Bachelor's,Senior Sales Representative,12.0,2509000.0
+26.0,Male,Bachelor's,Junior Sales Representative,1.0,1309000.0
+24.0,Female,Bachelor's,Customer Success Rep,0.0,1418000.0
+43.0,Male,Bachelor's,Senior Project Manager,15.0,3164000.0
+34.0,Male,Bachelor's,Senior Financial Manager,9.0,2618000.0
+48.0,Male,Master's,Director of Marketing,18.0,4451000.0
+24.0,Male,Bachelor's,Help Desk Analyst,0.0,1200000.0
+42.0,Male,Master's,Director of Operations,18.0,4211000.0
+26.0,Female,Master's,Junior Research Scientist,0.0,1615000.0
+39.0,Female,Bachelor's,Administrative Assistant,9.0,1811000.0
+32.0,Male,Master's,Senior Software Engineer,5.0,2749000.0
+48.0,Male,Master's,Director of Marketing,20.0,4495000.0
+30.0,Female,Bachelor's,Junior Marketing Coordinator,2.0,1418000.0
+49.0,Male,Bachelor's,Sales Executive,21.0,4102000.0
+47.0,Male,Master's,Director of Business Development,19.0,4167000.0
+31.0,Female,Bachelor's,Junior Financial Analyst,4.0,1636000.0
+34.0,Female,Master's,UX Designer,5.0,2291000.0
+49.0,Male,Master's,Director of Marketing,20.0,4167000.0
+47.0,Male,PhD,Senior Researcher,20.0,4102000.0
+26.0,Female,Master's,Junior Marketing Specialist,2.5,1396000.0
+41.0,Female,Bachelor's,Senior Project Coordinator,11.0,2618000.0
+46.0,Male,PhD,Research Director,18.0,5149000.0
+26.0,Male,Bachelor's,Junior Accountant,1.0,1309000.0
+27.0,Male,Bachelor's,Junior Sales Representative,1.0,1309000.0
+27.0,Male,Bachelor's,Junior Sales Representative,1.0,1331000.0
+30.0,Male,Bachelor's,Junior Operations Analyst,2.0,1549000.0
+31.0,Male,Master's,Senior Business Analyst,5.0,2422000.0
+33.0,Female,Bachelor's,Marketing Coordinator,4.0,1658000.0
+36.0,Male,Bachelor's,Senior Financial Manager,10.0,2662000.0
+26.0,Male,Bachelor's,Junior Software Developer,0.0,1331000.0
+36.0,Male,Master's,Senior Business Development Manager,11.0,3207000.0
+33.0,Female,Bachelor's,Junior Financial Analyst,7.0,1636000.0
+22.0,Female,Bachelor's,Junior Project Manager,0.5,1309000.0
+40.0,Female,Bachelor's,Office Manager,14.0,1898000.0
+45.0,Male,PhD,Senior Data Analyst,17.0,3927000.0
+24.0,Male,Bachelor's,Junior Product Manager,0.0,1418000.0
+23.0,Male,Bachelor's,Technical Writer,0.0,1505000.0
+43.0,Female,PhD,Senior Scientist,14.0,3622000.0
+39.0,Female,Bachelor's,Senior Sales Representative,12.0,2640000.0
+28.0,Female,Bachelor's,Junior Business Development Associate,0.0,1287000.0
+25.0,Female,Master's,Junior Research Scientist,0.0,1615000.0
+32.0,Female,Bachelor's,Customer Service Representative,7.0,1549000.0
+34.0,Female,Master's,Financial Advisor,10.0,2618000.0
+32.0,Male,Bachelor's,Junior Business Analyst,4.0,2051000.0
+25.0,Female,Master's,Junior Marketing Specialist,0.5,1418000.0
+24.0,Male,Bachelor's,Junior Customer Support Specialist,0.0,1265000.0
+45.0,Male,Master's,Senior Software Developer,16.0,3578000.0
+30.0,Male,Bachelor's,Junior Marketing Specialist,2.0,1527000.0
+27.0,Male,Bachelor's,Junior Accountant,2.0,1396000.0
+38.0,Female,Bachelor's,Senior Business Analyst,10.0,2945000.0
+46.0,Male,Bachelor's,Operations Analyst,22.0,3251000.0
+46.0,Female,Master's,Senior HR Manager,14.0,3556000.0
+43.0,Female,PhD,Senior Business Analyst,13.0,3665000.0
+32.0,Male,Bachelor's,Junior Business Analyst,4.0,1789000.0
+21.0,Female,Bachelor's,Junior Operations Coordinator,0.5,1375000.0
+29.0,Female,Bachelor's,Junior Business Development Associate,1.5,1309000.0
+43.0,Male,Bachelor's,Supply Chain Manager,19.0,2749000.0
+25.0,Female,Bachelor's,Marketing Coordinator,0.0,1505000.0
+27.0,Female,Master's,Junior Research Scientist,2.5,1636000.0
+33.0,Male,Bachelor's,Junior Operations Manager,4.0,1876000.0
+29.0,Female,Bachelor's,Junior Operations Manager,1.0,1375000.0
+41.0,Male,Bachelor's,Senior Product Manager,14.0,3818000.0
+26.0,Female,Master's,Junior UX Designer,0.5,1505000.0
+43.0,Male,Bachelor's,Operations Manager,14.0,2924000.0
+31.0,Male,Bachelor's,Junior Product Manager,3.0,1833000.0
+43.0,Female,PhD,Senior Business Analyst,13.0,3644000.0
+40.0,Female,Bachelor's,Senior Marketing Coordinator,11.0,3251000.0
+49.0,Female,Master's,Senior Financial Analyst,18.0,3818000.0
+42.0,Male,Bachelor's,Senior Project Manager,15.0,3578000.0
+47.0,Male,Master's,Director of Operations,20.0,4255000.0
+50.0,Male,PhD,Director of Operations,23.0,4800000.0
+28.0,Male,Bachelor's,Customer Success Manager,3.0,1418000.0
+23.0,Male,Bachelor's,Sales Representative,0.0,1222000.0
+24.0,Male,Bachelor's,Junior Developer,1.0,1484000.0
+26.0,Female,Master's,Junior Data Scientist,1.5,1440000.0
+23.0,Female,Bachelor's,Data Entry Clerk,0.0,1287000.0
+22.0,Male,Bachelor's,Junior Accountant,0.5,1309000.0
+31.0,Male,Master's,Senior Software Engineer,6.0,2684000.0
+32.0,Male,Bachelor's,Junior Accountant,5.0,1680000.0
+45.0,Male,Bachelor's,Operations Analyst,20.0,2945000.0
+36.0,Female,Bachelor's,Senior Marketing Specialist,8.0,2313000.0
+29.0,Male,Bachelor's,Junior Business Analyst,2.0,1375000.0
+46.0,Male,PhD,Senior Data Scientist,18.0,4036000.0
+36.0,Male,Bachelor's,Senior Product Manager,7.0,2553000.0
+21.0,Male,Bachelor's,Junior Account Manager,0.5,1484000.0
+40.0,Female,Master's,Project Manager,14.0,3382000.0
+22.0,Male,Bachelor's,Junior Business Development Associate,0.0,1396000.0
+39.0,Male,Bachelor's,Senior Marketing Specialist,10.0,3164000.0
+49.0,Female,PhD,Director of Sales and Marketing,20.0,4211000.0
+23.0,Male,Bachelor's,Junior Developer,0.5,1375000.0
+36.0,Male,Bachelor's,Senior Operations Analyst,7.0,2378000.0
+49.0,Female,Master's,Director of Marketing,21.0,4385000.0
+48.0,Male,PhD,Director of Operations,21.0,4451000.0
+23.0,Male,Bachelor's,Sales Representative,0.0,1265000.0
+42.0,Female,Master's,Senior Human Resources Manager,13.0,3600000.0
+32.0,Male,Bachelor's,Junior Sales Representative,2.0,1505000.0
+49.0,Male,Master's,Director of Marketing,21.0,4233000.0
+34.0,Male,Bachelor's,Senior Operations Coordinator,6.0,2356000.0
+41.0,Female,Master's,Senior Training Specialist,14.0,2858000.0
+43.0,Female,Bachelor's,Senior Project Manager,13.0,3382000.0
+40.0,Female,Bachelor's,Senior Sales Representative,12.0,2531000.0
+30.0,Male,Bachelor's,Junior Web Designer,4.0,1615000.0
+50.0,Male,Bachelor's,Sales Executive,21.0,3884000.0
+40.0,Male,Bachelor's,Senior Marketing Specialist,11.0,3404000.0
+34.0,Male,Bachelor's,Senior Business Development Manager,6.0,2487000.0
+28.0,Female,Master's,Data Analyst,2.0,1876000.0
+26.0,Male,Bachelor's,Junior Software Developer,0.0,1287000.0
+22.0,Male,Bachelor's,Junior Business Development Associate,1.0,1353000.0
+27.0,Male,Bachelor's,Technical Support Specialist,0.0,1375000.0
+24.0,Female,Bachelor's,Customer Success Rep,0.0,1440000.0
+50.0,Female,Master's,Director of Marketing,22.0,4451000.0
+48.0,Female,Master's,Director of Operations,19.0,4342000.0
+26.0,Female,Bachelor's,Customer Success Rep,1.0,1418000.0
+40.0,Male,Bachelor's,Senior Financial Analyst,12.0,3382000.0
+40.0,Female,Bachelor's,Senior Marketing Manager,11.0,2836000.0
+45.0,Male,PhD,Senior Manager,15.0,3818000.0
+40.0,Female,Master's,Senior Marketing Manager,11.0,2815000.0
+38.0,Female,Bachelor's,Senior Business Analyst,10.0,2945000.0
+48.0,Female,Master's,Director of Human Capital,21.0,4276000.0
+40.0,Male,Bachelor's,Senior Financial Analyst,12.0,3251000.0
+41.0,Female,Bachelor's,Senior Account Manager,15.0,3055000.0
+46.0,Female,PhD,Senior Product Designer,15.0,3775000.0
+34.0,Female,Master's,Senior Financial Advisor,6.0,2291000.0
+25.0,Male,Bachelor's,Junior Account Manager,0.0,1484000.0
+38.0,Female,Bachelor's,Senior Account Executive,12.0,2640000.0
+36.0,Male,Bachelor's,Senior Project Coordinator,11.0,2727000.0
+26.0,Male,Bachelor's,Junior Software Developer,2.0,1287000.0
+43.0,Male,Master's,Director of Marketing,18.0,4255000.0
+35.0,Female,Bachelor's,Senior Marketing Analyst,8.0,2444000.0
+25.0,Female,Master's,Junior UX Designer,0.0,1571000.0
+48.0,Female,Bachelor's,HR Manager,18.0,3447000.0
+34.0,Male,Master's,Product Manager,6.0,2684000.0
+30.0,Female,Bachelor's,Junior Operations Coordinator,2.0,1418000.0
+39.0,Female,Bachelor's,Senior Business Analyst,10.0,2836000.0
+40.0,Female,Master's,Senior Project Coordinator,15.0,2378000.0
+23.0,Male,Bachelor's,Customer Service Rep,0.0,1331000.0
+36.0,Female,Bachelor's,Senior Marketing Analyst,10.0,2487000.0
+25.0,Male,Bachelor's,Junior Product Manager,0.0,1396000.0
+34.0,Female,Bachelor's,Junior Financial Analyst,5.0,2073000.0
+41.0,Male,Master's,Financial Manager,13.0,3600000.0
+40.0,Female,PhD,Senior Marketing Director,17.0,4276000.0
+37.0,Female,Bachelor's,Senior Operations Coordinator,8.0,3033000.0
+48.0,Male,Master's,Director of Marketing,21.0,4538000.0
+35.0,Female,Bachelor's,Sales Associate,5.0,1767000.0
+42.0,Male,Bachelor's,Supply Chain Manager,18.0,2945000.0
+31.0,Male,Bachelor's,Junior Marketing Specialist,5.0,1658000.0
+24.0,Male,Bachelor's,Junior Customer Support Specialist,1.0,1309000.0
+38.0,Female,Master's,Senior HR Generalist,9.0,2684000.0
+29.0,Female,Bachelor's,Junior Project Manager,2.0,1418000.0
+33.0,Male,Bachelor's,Junior Business Analyst,4.0,1855000.0
+41.0,Female,Master's,Creative Director,14.0,3011000.0
+23.0,Female,Bachelor's,Customer Success Rep,0.0,1331000.0
+29.0,Female,Bachelor's,Junior HR Generalist,4.0,1505000.0
+21.0,Male,Bachelor's,Junior Developer,0.0,1309000.0
+38.0,Male,Master's,Senior IT Consultant,9.0,2945000.0
+38.0,Male,PhD,Senior Scientist,12.0,3360000.0
+23.0,Male,Bachelor's,Junior Customer Support Specialist,0.0,1353000.0
+40.0,Female,Bachelor's,HR Generalist,15.0,2291000.0
+35.0,Male,Bachelor's,Senior Operations Coordinator,9.0,2684000.0
+32.0,Male,Bachelor's,Junior Accountant,4.0,1724000.0
+41.0,Female,Master's,Data Analyst,13.0,2291000.0
+39.0,Male,Bachelor's,Customer Service Manager,11.0,2335000.0
+43.0,Male,Master's,Director of Marketing,18.0,4255000.0
+22.0,Male,Bachelor's,Junior Product Manager,1.0,1440000.0
+22.0,Male,Bachelor's,Junior Accountant,0.5,1418000.0
+49.0,Female,Master's,Senior Financial Analyst,17.0,3818000.0
+43.0,Male,PhD,Senior Data Scientist,16.0,4342000.0
+34.0,Male,Bachelor's,Senior Operations Coordinator,7.0,2509000.0
+22.0,Female,Bachelor's,Junior Project Manager,0.5,1353000.0
+27.0,Male,Bachelor's,Junior Product Manager,3.0,1527000.0
+43.0,Male,Bachelor's,Operations Manager,15.0,3316000.0
+31.0,Female,Bachelor's,Junior Business Development Associate,2.0,1615000.0
+39.0,Female,Master's,Senior Human Resources Specialist,11.0,2924000.0
+34.0,Male,Bachelor's,Senior Business Development Manager,6.0,2313000.0
+34.0,Male,Master's,Product Designer,6.0,2509000.0
+23.0,Female,Master's,Junior Research Scientist,0.0,1658000.0
+31.0,Female,Bachelor's,Junior Marketing Manager,6.0,1789000.0
+27.0,Male,Bachelor's,Junior Software Engineer,0.0,1353000.0
+49.0,Male,Bachelor's,CEO,25.0,6000000.0
+25.0,Female,Master's,Junior Research Scientist,0.0,1549000.0
+28.0,Female,Bachelor's,Junior Operations Manager,1.0,1309000.0
+36.0,Male,Bachelor's,Senior Accountant,7.0,2509000.0
+24.0,Female,Bachelor's,Customer Success Rep,0.0,1396000.0
+26.0,Male,Bachelor's,Junior Customer Support Specialist,2.0,1265000.0
+45.0,Male,PhD,Research Director,15.0,4560000.0
+35.0,Female,Master's,Financial Advisor,12.0,2858000.0
+32.0,Male,Bachelor's,Web Developer,5.0,1942000.0
+35.0,Male,Bachelor's,Senior Financial Manager,9.0,2727000.0
+50.0,Female,PhD,Director of Operations,23.0,4582000.0
+48.0,Male,Master's,Director of Marketing,21.0,4473000.0
+49.0,Male,PhD,Director of Operations,21.0,4473000.0
+43.0,Male,Bachelor's,Senior Project Manager,17.0,3862000.0
+34.0,Male,Bachelor's,Senior Operations Coordinator,7.0,2509000.0
+39.0,Male,Bachelor's,Customer Service Manager,11.0,2204000.0
+23.0,Male,Bachelor's,Customer Service Rep,0.0,1396000.0
+44.0,Female,PhD,Senior Scientist,16.0,3600000.0
+47.0,Female,Master's,Director of Marketing,20.0,4473000.0
+26.0,Male,Bachelor's,Junior Customer Support Specialist,3.0,1309000.0
+30.0,Male,Bachelor's,Junior Marketing Coordinator,3.0,1418000.0
+37.0,Male,PhD,Senior Scientist,11.0,3164000.0
+45.0,Male,Bachelor's,Senior Sales Manager,16.0,3513000.0
+50.0,Female,Master's,Senior Financial Analyst,20.0,3862000.0
+43.0,Male,Bachelor's,Supply Chain Manager,18.0,2836000.0
+35.0,Female,Bachelor's,Sales Associate,7.0,1876000.0
+44.0,Male,Bachelor's,Senior Sales Manager,15.0,3207000.0
+50.0,Male,Bachelor's,CEO,24.0,6000000.0
+37.0,Male,Bachelor's,Senior Operations Manager,10.0,2771000.0
+24.0,Female,Master's,Junior Research Scientist,0.0,1527000.0
+28.0,Male,Bachelor's,Marketing Analyst,2.0,1767000.0
+22.0,Female,Bachelor's,Junior Sales Representative,0.5,1331000.0
+21.0,Male,Bachelor's,Junior Software Engineer,0.5,1396000.0
+29.0,Female,Bachelor's,Junior HR Coordinator,2.0,1396000.0
+34.0,Male,Bachelor's,Junior Business Analyst,5.0,1985000.0
+24.0,Male,Bachelor's,Junior Accountant,0.0,1353000.0
+30.0,Male,Bachelor's,Network Engineer,3.0,2029000.0
+32.0,Male,Bachelor's,Junior Product Manager,4.0,1942000.0
+23.0,Male,Bachelor's,Junior Customer Support Specialist,0.0,1287000.0
+45.0,Male,Bachelor's,Senior Software Engineer,14.0,3556000.0
+26.0,Female,Bachelor's,Data Entry Clerk,0.0,1287000.0
+34.0,Male,Master's,Product Marketing Manager,6.0,2531000.0
+46.0,Female,Master's,Director of Marketing,17.0,4364000.0
+34.0,Male,Bachelor's,Junior Business Analyst,5.0,1920000.0
+23.0,Male,Bachelor's,Help Desk Analyst,0.0,1353000.0
+39.0,Male,PhD,Senior Scientist,13.0,3295000.0
+48.0,Male,PhD,Principal Engineer,19.0,4211000.0
+43.0,Male,Bachelor's,Senior Software Engineer,13.0,3382000.0
+46.0,Male,PhD,Senior Data Engineer,16.0,3818000.0
+27.0,Male,Bachelor's,Junior Operations Analyst,0.0,1287000.0
+33.0,Male,Bachelor's,Junior Product Manager,4.0,1855000.0
+45.0,Female,PhD,Senior UX Designer,16.0,4036000.0
+27.0,Male,Bachelor's,Junior Software Engineer,2.0,1331000.0
+41.0,Male,Bachelor's,Senior Product Manager,15.0,4080000.0
+30.0,Male,Bachelor's,IT Support,3.0,1680000.0
+46.0,Male,PhD,Senior Data Scientist,21.0,4538000.0
+47.0,Female,Bachelor's,HR Manager,16.0,3404000.0
+31.0,Male,Master's,Senior Software Engineer,6.0,2771000.0
+46.0,Male,Master's,Director of Sales,20.0,4189000.0
+30.0,Male,Bachelor's,Junior Business Analyst,1.0,1396000.0
+25.0,Male,Bachelor's,Junior Developer,1.0,1396000.0
+37.0,Male,Master's,Senior IT Consultant,7.0,2705000.0
+35.0,Male,Master's,Product Manager,7.0,2836000.0
+49.0,Female,Master's,Director of Marketing,20.0,4145000.0
+46.0,Male,PhD,Senior Data Scientist,18.0,4036000.0
+26.0,Female,Bachelor's,Data Entry Clerk,0.0,1265000.0
+23.0,Male,Bachelor's,Junior Software Developer,0.0,1331000.0
+26.0,Male,Bachelor's,Junior Accountant,0.0,1309000.0
+25.0,Male,Bachelor's,Junior Sales Representative,0.0,1287000.0
+41.0,Female,Bachelor's,Senior Project Coordinator,10.0,2618000.0
+44.0,Male,Bachelor's,Senior Sales Manager,16.0,3273000.0
+47.0,Male,Master's,Director of Operations,19.0,4342000.0
+32.0,Male,Bachelor's,Junior Business Analyst,3.0,1702000.0
+22.0,Female,Bachelor's,Junior Business Development Associate,0.0,1244000.0
+28.0,Male,Bachelor's,Customer Service Rep,4.0,1353000.0
+38.0,Female,Bachelor's,Senior Product Manager,10.0,3164000.0
+38.0,Male,PhD,Senior Scientist,11.0,3164000.0
+32.0,Female,Bachelor's,Junior Marketing Manager,4.0,1855000.0
+24.0,Male,Bachelor's,Junior Accountant,0.0,1265000.0
+28.0,Male,Bachelor's,Junior Marketing Coordinator,2.0,1418000.0
+23.0,Female,Master's,Junior UX Designer,0.0,1440000.0
+32.0,Male,Bachelor's,Junior Operations Analyst,5.0,1789000.0
+46.0,Male,PhD,Senior Manager,17.0,3556000.0
+33.0,Female,Bachelor's,Junior Marketing Manager,5.0,2073000.0
+37.0,Female,Bachelor's,Senior Human Resources Coordinator,9.0,2204000.0
+40.0,Female,Bachelor's,Administrative Assistant,10.0,1724000.0
+31.0,Male,Bachelor's,Network Engineer,5.0,1789000.0
+24.0,Male,Bachelor's,Junior Accountant,0.0,1309000.0
+22.0,Male,Bachelor's,Junior Software Developer,1.0,1309000.0
+33.0,Male,Bachelor's,Business Analyst,7.0,2182000.0
+31.0,Male,Bachelor's,Junior Accountant,4.0,1636000.0
+49.0,Male,Bachelor's,CEO,23.0,6000000.0
+48.0,Male,PhD,Senior Research Scientist,22.0,4080000.0
+39.0,Female,Bachelor's,Recruiter,11.0,2073000.0
+47.0,Male,Bachelor's,Senior Sales Manager,19.0,3513000.0
+38.0,Female,Bachelor's,Senior Project Manager,12.0,3185000.0
+32.0,Female,Bachelor's,Junior Financial Analyst,4.0,1549000.0
+45.0,Male,Bachelor's,Operations Manager,17.0,3185000.0
+45.0,Male,Master's,Director of Engineering,18.0,4276000.0
+22.0,Male,Bachelor's,Junior Marketing Coordinator,1.0,1418000.0
+50.0,Male,Bachelor's,Sales Director,22.0,4385000.0
+25.0,Male,Bachelor's,Junior Account Manager,0.0,1440000.0
+46.0,Male,Master's,VP of Finance,19.0,5258000.0
+48.0,Male,PhD,Director of Operations,19.0,4276000.0
+49.0,Female,Master's,Director of Marketing,22.0,4865000.0
+48.0,Male,PhD,Principal Engineer,19.0,4385000.0
+47.0,Male,Bachelor's,Senior Sales Manager,20.0,3491000.0
+31.0,Female,Bachelor's,Junior Marketing Coordinator,3.0,1375000.0
+39.0,Female,Master's,Senior Training Specialist,10.0,2575000.0
+39.0,Female,Bachelor's,HR Manager,10.0,2160000.0
+45.0,Female,PhD,Senior UX Designer,16.0,4036000.0
+48.0,Male,PhD,Senior Research Scientist,23.0,4036000.0
+26.0,Male,Bachelor's,Sales Representative,0.0,1200000.0
+35.0,Female,Bachelor's,Junior Marketing Analyst,6.0,2095000.0
+33.0,Male,Bachelor's,Senior Business Analyst,6.0,2335000.0
+41.0,Female,PhD,Senior Marketing Director,17.0,3905000.0
+37.0,Female,Master's,Public Relations Manager,8.0,2509000.0
+38.0,Female,Master's,Senior Project Coordinator,13.0,2378000.0
+45.0,Female,PhD,Senior Data Engineer,18.0,4124000.0
+43.0,Male,Bachelor's,Senior Operations Manager,13.0,3033000.0
+35.0,Female,Bachelor's,Senior Financial Manager,7.0,2531000.0
+37.0,Female,Master's,Software Manager,11.0,2945000.0
+41.0,Female,Bachelor's,Senior Marketing Coordinator,11.0,2444000.0
+44.0,Female,PhD,Senior Data Engineer,16.0,4036000.0
+27.0,Female,Bachelor's,Junior Operations Manager,0.0,1265000.0
+33.0,Female,Master's,Financial Advisor,8.0,2662000.0
+31.0,Male,Bachelor's,Junior Operations Analyst,3.0,1636000.0
+28.0,Female,Master's,UX Researcher,2.0,1985000.0
+39.0,Female,Bachelor's,Senior Project Manager,13.0,3491000.0
+37.0,Male,Bachelor's,Senior Marketing Analyst,9.0,2727000.0
+44.0,Female,PhD,Senior Product Designer,13.0,3556000.0
+44.0,Female,PhD,Senior Business Analyst,15.0,3818000.0
+32.0,Male,Master's,Senior Business Analyst,6.0,2509000.0
+42.0,Male,Bachelor's,Supply Chain Manager,17.0,2902000.0
+27.0,Female,Bachelor's,Social Media Specialist,2.0,1462000.0
+27.0,Female,Master's,UX Researcher,2.0,1964000.0
+30.0,Male,Bachelor's,Junior Marketing Specialist,3.0,1527000.0
+48.0,Male,Master's,Director of Marketing,22.0,4604000.0
+47.0,Male,Master's,Director of Operations,18.0,4276000.0
+39.0,Female,Bachelor's,Event Coordinator,11.0,1767000.0
+22.0,Male,Bachelor's,Junior Software Engineer,0.5,1418000.0
+38.0,Male,Bachelor's,Customer Service Manager,11.0,2400000.0
+35.0,Male,Bachelor's,Senior Project Coordinator,9.0,2618000.0
+46.0,Male,Master's,Senior Project Manager,21.0,3491000.0
+34.0,Female,Master's,Senior Financial Advisor,6.0,2727000.0
+21.0,Male,Bachelor's,Junior Accountant,0.0,1287000.0
+39.0,Female,Bachelor's,Training Specialist,12.0,2029000.0
+37.0,Male,Bachelor's,Senior Financial Analyst,8.0,2531000.0
+32.0,Female,Bachelor's,Marketing Coordinator,5.0,1767000.0
+27.0,Female,Master's,Junior Data Scientist,1.5,1462000.0
+22.0,Male,Bachelor's,Junior Marketing Coordinator,1.0,1353000.0
+30.0,Male,Bachelor's,Junior Operations Analyst,2.0,1615000.0
+44.0,Female,Master's,Director of Marketing,14.0,4167000.0
+36.0,Male,Master's,Senior Product Manager,12.0,3316000.0
+31.0,Male,Bachelor's,Network Engineer,4.0,1942000.0
+23.0,Male,Bachelor's,Junior Business Development Associate,0.0,1265000.0
+45.0,Male,PhD,Senior Researcher,18.0,3556000.0
+42.0,Female,Master's,Creative Director,14.0,3164000.0
+50.0,Female,Master's,Senior HR Manager,21.0,4036000.0
+26.0,Female,Bachelor's,Customer Success Rep,0.0,1396000.0
+40.0,Female,Bachelor's,Senior Marketing Manager,10.0,2902000.0
+23.0,Male,Bachelor's,Junior Sales Representative,0.0,1287000.0
+27.0,Male,Bachelor's,Junior Product Manager,2.0,1418000.0
+22.0,Male,Bachelor's,Junior Business Development Associate,0.0,1375000.0
+47.0,Male,PhD,Research Scientist,22.0,3927000.0
+24.0,Female,Master's,UX Researcher,0.0,1876000.0
+24.0,Female,Master's,UX Researcher,0.0,1898000.0
+49.0,Female,Master's,Director of Finance,19.0,4451000.0
+45.0,Female,PhD,Senior UX Designer,15.0,4080000.0
+38.0,Female,Master's,Senior HR Generalist,10.0,2640000.0
+26.0,Male,Bachelor's,Junior Customer Support Specialist,1.0,1309000.0
+23.0,Female,Master's,Junior Marketing Specialist,0.0,1396000.0
+41.0,Female,Bachelor's,HR Manager,13.0,2313000.0
+36.0,Male,Bachelor's,Software Project Manager,9.0,2531000.0
+37.0,Male,Bachelor's,Senior Financial Analyst,8.0,2509000.0
+35.0,Female,Master's,Financial Advisor,10.0,2553000.0
+44.0,Male,PhD,Senior Data Engineer,15.0,3775000.0
+39.0,Female,Bachelor's,Event Coordinator,12.0,1855000.0
+38.0,Female,Bachelor's,Recruiter,11.0,2007000.0
+45.0,Male,Master's,Senior Software Developer,16.0,3295000.0
+42.0,Male,Master's,Director of Marketing,17.0,4167000.0
+38.0,Female,Bachelor's,Senior Business Analyst,10.0,2945000.0
+50.0,Female,PhD,Director of Operations,22.0,4800000.0
+22.0,Female,Bachelor's,Junior HR Coordinator,0.5,1440000.0
+47.0,Male,PhD,Director of Engineering,21.0,4604000.0
+28.0,Female,Bachelor's,Junior Designer,0.0,1353000.0
+36.0,Male,Bachelor's,Senior Financial Manager,10.0,2902000.0
+22.0,Male,Bachelor's,Junior Marketing Coordinator,0.5,1396000.0
+30.0,Female,Bachelor's,Content Marketing Manager,3.0,1636000.0
+41.0,Female,Master's,Senior Human Resources Manager,12.0,3142000.0
+26.0,Female,Master's,Junior Research Scientist,0.0,1593000.0
+26.0,Male,Bachelor's,Junior Accountant,1.0,1418000.0
+32.0,Male,Bachelor's,Junior Business Analyst,2.0,1767000.0
+50.0,Female,PhD,Director of Human Resources,21.0,4407000.0
+25.0,Male,Bachelor's,Junior Developer,1.0,1484000.0
+45.0,Male,PhD,Senior Data Analyst,18.0,3905000.0
+38.0,Male,PhD,Senior Scientist,10.0,2836000.0
+31.0,Male,Bachelor's,Junior Advertising Coordinator,4.0,1571000.0
+27.0,Female,Bachelor's,Marketing Coordinator,2.0,1549000.0
+41.0,Female,PhD,Senior Marketing Manager,18.0,3775000.0
+49.0,Female,Bachelor's,HR Manager,20.0,3862000.0
+39.0,Female,Master's,Public Relations Manager,12.0,2509000.0
+34.0,Male,Master's,Senior Software Developer,9.0,2902000.0
+28.0,Female,Bachelor's,Junior Project Manager,1.0,1505000.0
+30.0,Male,Master's,Data Scientist,5.0,2225000.0
+34.0,Male,Bachelor's,Senior Financial Manager,7.0,2553000.0
+26.0,Male,Bachelor's,Customer Service Rep,1.0,1418000.0
+35.0,Female,Bachelor's,Senior Marketing Analyst,9.0,2553000.0
+29.0,Male,Bachelor's,Junior Business Analyst,3.0,1418000.0
+35.0,Male,Bachelor's,Senior Financial Manager,10.0,2989000.0
+49.0,Female,Master's,Director of Marketing,21.0,4473000.0
+23.0,Female,Bachelor's,Data Entry Clerk,0.0,1265000.0
+37.0,Male,Master's,Senior Business Analyst,9.0,2902000.0
+43.0,Male,Bachelor's,Senior Software Engineer,14.0,3425000.0
+23.0,Female,Bachelor's,Junior Marketing Analyst,0.5,1353000.0
+42.0,Male,Master's,Financial Manager,15.0,3927000.0
+39.0,Female,Master's,Senior Training Specialist,12.0,3011000.0
+37.0,Female,Bachelor's,Sales Associate,8.0,1985000.0
+40.0,Female,Bachelor's,Training Specialist,14.0,2007000.0
+44.0,Female,Master's,Senior HR Specialist,15.0,3600000.0
+50.0,Female,Master's,Director of Operations,21.0,4036000.0
+21.0,Female,Bachelor's,Junior Marketing Coordinator,0.5,1418000.0
+48.0,Male,Master's,VP of Operations,21.0,5236000.0
+24.0,Female,Bachelor's,Marketing Coordinator,0.0,1418000.0
+22.0,Male,Bachelor's,Junior Software Engineer,0.0,1287000.0
+47.0,Male,Master's,Director of Operations,18.0,4495000.0
+32.0,Female,Bachelor's,Junior Account Manager,5.0,1745000.0
+37.0,Male,Master's,Senior Business Development Manager,13.0,3316000.0
+36.0,Female,Bachelor's,Senior Marketing Manager,9.0,2705000.0
+47.0,Male,PhD,Senior Researcher,18.0,3818000.0
+40.0,Male,Bachelor's,Senior Product Manager,14.0,3731000.0
+32.0,Male,Bachelor's,Junior Software Developer,3.0,1593000.0
+23.0,Male,Bachelor's,Junior Sales Representative,0.0,1265000.0
+44.0,Male,Bachelor's,Operations Manager,15.0,2989000.0
+49.0,Male,Master's,Operations Director,18.0,4276000.0
+43.0,Female,PhD,Senior Data Scientist,18.0,3775000.0
+25.0,Female,Master's,Junior Data Scientist,0.5,1462000.0
+35.0,Female,Bachelor's,Senior Financial Manager,8.0,2509000.0
+30.0,Male,Bachelor's,Marketing Analyst,3.0,1833000.0
+40.0,Female,Bachelor's,Senior Project Coordinator,9.0,2444000.0
+30.0,Female,Bachelor's,Graphic Designer,4.0,1593000.0
+25.0,Male,Bachelor's,Junior Customer Support Specialist,1.0,1265000.0
+39.0,Female,Master's,Senior Project Coordinator,13.0,2291000.0
+28.0,Female,Master's,Junior UX Designer,1.5,1462000.0
+31.0,Male,Bachelor's,Junior Financial Analyst,3.0,1636000.0
+22.0,Female,Bachelor's,Junior Marketing Coordinator,0.0,1309000.0
+47.0,Male,Master's,Director of Operations,20.0,4407000.0
+29.0,Male,Bachelor's,Junior Web Designer,4.0,1527000.0
+40.0,Female,Master's,Senior Training Specialist,13.0,2815000.0
+23.0,Female,Bachelor's,Marketing Coordinator,0.0,1418000.0
+25.0,Male,Bachelor's,Junior Customer Support Specialist,1.0,1287000.0
+29.0,Male,Bachelor's,Junior Marketing Coordinator,2.0,1418000.0
+27.0,Male,Bachelor's,Junior Business Development Associate,0.0,1375000.0
+47.0,Male,PhD,Principal Engineer,20.0,4625000.0
+26.0,Male,Bachelor's,Technical Writer,2.0,1505000.0
+49.0,Male,Master's,Director of Marketing,23.0,4625000.0
+43.0,Male,Bachelor's,Senior Software Engineer,13.0,3469000.0
+39.0,Male,Master's,Senior IT Consultant,11.0,2836000.0
+36.0,Female,Bachelor's,Recruiter,9.0,1855000.0
+49.0,Female,PhD,Director of Operations,20.0,4298000.0
+38.0,Female,Master's,Digital Marketing Manager,10.0,2509000.0
+31.0,Female,Bachelor's,Junior Marketing Coordinator,2.0,1636000.0
+37.0,Female,Bachelor's,Senior Human Resources Coordinator,10.0,2291000.0
+21.0,Female,Bachelor's,Junior Project Manager,0.5,1375000.0
+40.0,Female,PhD,Senior Marketing Director,17.0,4036000.0
+38.0,Female,Bachelor's,Senior Human Resources Coordinator,10.0,2291000.0
+24.0,Female,Master's,Junior UX Designer,0.0,1462000.0
+43.0,Female,PhD,Senior Marketing Manager,18.0,3600000.0
+48.0,Male,Bachelor's,Senior Sales Manager,21.0,3578000.0
+47.0,Male,PhD,Director of Engineering,20.0,4473000.0
+42.0,Female,Bachelor's,Senior Project Coordinator,12.0,2815000.0
+46.0,Female,PhD,Senior Product Designer,15.0,3818000.0
+22.0,Male,Bachelor's,Junior Sales Representative,0.5,1287000.0
+32.0,Male,Bachelor's,Account Manager,5.0,2182000.0
+38.0,Female,Master's,Digital Marketing Manager,9.0,2422000.0
+49.0,Female,Master's,Director of HR,20.0,4364000.0
+25.0,Male,Bachelor's,Junior Accountant,2.0,1396000.0
+47.0,Male,PhD,Director of Engineering,19.0,4756000.0
+50.0,Female,Master's,Director of Finance,21.0,4407000.0
+28.0,Male,Bachelor's,Junior Account Manager,2.0,1527000.0
+42.0,Male,Bachelor's,Senior Operations Manager,13.0,3164000.0
+29.0,Female,Bachelor's,Junior Project Manager,2.0,1418000.0
+34.0,Male,Bachelor's,Senior Operations Coordinator,6.0,2465000.0
+36.0,Female,Master's,Senior Marketing Analyst,9.0,2836000.0
+49.0,Female,Bachelor's,HR Manager,19.0,3709000.0
+42.0,Female,Bachelor's,Senior Project Manager,12.0,3185000.0
+45.0,Male,Master's,Senior Project Manager,19.0,3142000.0
+45.0,Male,Bachelor's,Senior Software Engineer,13.0,3382000.0
+22.0,Male,Bachelor's,Junior Accountant,1.0,1396000.0
+25.0,Male,Bachelor's,Technical Writer,0.0,1440000.0
+25.0,Female,Master's,Junior Data Scientist,0.0,1549000.0
+43.0,Female,PhD,Senior Consultant,15.0,3600000.0
+38.0,Female,Bachelor's,Training Specialist,12.0,2073000.0
+38.0,Male,PhD,Senior Engineer,10.0,2836000.0
+23.0,Female,Master's,UX Researcher,0.0,1745000.0
+25.0,Male,Bachelor's,Sales Representative,1.0,1222000.0
+21.0,Male,Bachelor's,Junior Marketing Coordinator,0.0,1353000.0
+22.0,Male,Bachelor's,Junior Operations Analyst,1.0,1309000.0
+32.0,Female,Bachelor's,Junior Marketing Manager,5.0,1855000.0
+41.0,Female,PhD,Senior Data Scientist,14.0,3840000.0
+25.0,Male,Bachelor's,Technical Writer,0.0,1527000.0
+29.0,Male,Bachelor's,Junior Marketing Specialist,1.0,1527000.0
+28.0,Female,Bachelor's,Junior Marketing Analyst,1.0,1440000.0
+30.0,Male,Bachelor's,Junior Business Analyst,2.0,1418000.0
+33.0,Female,Bachelor's,Junior Operations Analyst,4.0,1942000.0
+37.0,Female,Bachelor's,Senior Financial Manager,10.0,3185000.0
+21.0,Female,Bachelor's,Junior Business Development Associate,0.0,1287000.0
+28.0,Male,Bachelor's,Junior Sales Representative,2.0,1309000.0
+33.0,Female,Master's,UX Designer,4.0,2138000.0
+22.0,Male,Bachelor's,Junior Marketing Coordinator,0.0,1375000.0
+38.0,Female,Bachelor's,Senior Account Executive,11.0,2487000.0
+47.0,Male,Master's,Director of Operations,19.0,4604000.0
+43.0,Male,Bachelor's,Supply Chain Manager,17.0,2662000.0
+32.0,Male,Bachelor's,Junior Financial Advisor,4.0,1964000.0
+31.0,Female,Bachelor's,Junior Social Media Manager,3.0,1484000.0
+41.0,Male,Bachelor's,Senior Product Manager,13.0,3600000.0
+25.0,Female,Master's,Junior Marketing Specialist,0.5,1331000.0
+37.0,Male,Bachelor's,Software Project Manager,8.0,2662000.0
+48.0,Female,Master's,Senior Financial Analyst,16.0,3404000.0
+42.0,Male,Bachelor's,Senior Project Manager,14.0,3120000.0
+41.0,Female,Master's,Senior Marketing Manager,14.0,2989000.0
+30.0,Male,Master's,Data Scientist,4.0,2182000.0
+38.0,Female,Bachelor's,Senior Business Analyst,11.0,3076000.0
+44.0,Male,PhD,Senior Manager,14.0,3731000.0
+32.0,Female,Bachelor's,Junior Financial Analyst,3.0,1571000.0
+37.0,Male,Bachelor's,Project Manager,11.0,2531000.0
+21.0,Male,Bachelor's,Junior Account Manager,0.0,1440000.0
+36.0,Male,Bachelor's,Senior Project Coordinator,10.0,2793000.0
+41.0,Female,Master's,Senior Graphic Designer,14.0,2815000.0
+41.0,Female,Master's,Project Manager,15.0,3382000.0
+23.0,Male,Bachelor's,Junior Business Development Associate,0.0,1222000.0
+37.0,Female,Master's,Digital Marketing Manager,8.0,2335000.0
+48.0,Female,Master's,Director of Human Capital,20.0,4298000.0
+26.0,Female,Bachelor's,Customer Success Rep,2.0,1484000.0
+31.0,Male,Bachelor's,Junior Advertising Coordinator,3.0,1527000.0
+46.0,Male,Master's,Director of Marketing,18.0,3927000.0
+25.0,Male,Bachelor's,Junior Customer Support Specialist,0.0,1244000.0
+29.0,Male,Bachelor's,Junior Financial Analyst,3.0,1396000.0
+28.0,Female,Bachelor's,Junior Project Manager,2.0,1396000.0
+48.0,Female,Master's,Director of HR,20.0,4473000.0
+46.0,Male,Master's,Senior Project Manager,19.0,3600000.0
+44.0,Male,Bachelor's,Senior Sales Manager,16.0,3229000.0
+35.0,Male,Master's,Product Marketing Manager,8.0,2618000.0
+31.0,Female,Bachelor's,Junior Marketing Manager,2.0,1680000.0
+24.0,Female,Master's,Junior Data Scientist,0.0,1418000.0
+22.0,Male,Bachelor's,Junior Business Development Associate,1.0,1375000.0
+36.0,Male,Bachelor's,Sales Manager,8.0,2640000.0
+50.0,Female,Master's,Director of Marketing,23.0,5018000.0
+42.0,Male,Master's,Project Engineer,13.0,2967000.0
+26.0,Male,Bachelor's,Junior Business Development Associate,0.5,1265000.0
+50.0,Female,Master's,Director of Operations,21.0,3731000.0
+44.0,Male,Bachelor's,Operations Analyst,20.0,3098000.0
+48.0,Male,Master's,Operations Director,18.0,4691000.0
+28.0,Female,Bachelor's,Copywriter,2.0,1418000.0
+41.0,Female,Master's,Senior Marketing Analyst,13.0,2836000.0
+26.0,Male,Bachelor's,Junior Account Manager,0.0,1484000.0
+31.0,Male,Bachelor's,Junior Project Manager,3.0,1745000.0
+37.0,Male,Bachelor's,Senior Marketing Analyst,9.0,2553000.0
+33.0,Male,Bachelor's,Junior Financial Advisor,4.0,1811000.0
+28.0,Male,Bachelor's,Junior Business Development Associate,2.0,1418000.0
+34.0,Male,Bachelor's,Junior Marketing Specialist,5.0,2007000.0
+49.0,Male,PhD,Principal Engineer,21.0,4495000.0
+21.0,Male,Bachelor's,Junior Account Manager,0.5,1440000.0
+40.0,Male,Bachelor's,Senior Product Manager,14.0,3578000.0
+21.0,Male,Bachelor's,Junior Software Engineer,0.0,1418000.0
+36.0,Male,Master's,Product Marketing Manager,9.0,2705000.0
+50.0,Female,Master's,Director of Operations,23.0,5018000.0
+41.0,Male,Master's,Project Engineer,12.0,2705000.0
+34.0,Female,Bachelor's,Senior Financial Manager,6.0,2444000.0
+33.0,Male,Bachelor's,Junior Marketing Specialist,5.0,2073000.0
+29.0,Male,Bachelor's,Technical Support Specialist,2.0,1375000.0
+47.0,Male,PhD,Senior Researcher,18.0,3665000.0
+50.0,Female,PhD,Director of Sales and Marketing,22.0,4516000.0
+32.0,Female,Bachelor's,Junior Marketing Manager,5.0,1833000.0
+29.0,Female,Bachelor's,Junior Designer,2.0,1331000.0
+47.0,Male,Master's,VP of Operations,18.0,4647000.0
+48.0,Male,Master's,Director of Marketing,20.0,4320000.0
+30.0,Male,Bachelor's,Junior Marketing Specialist,4.0,1549000.0
+44.0,Male,Bachelor's,Senior IT Support Specialist,14.0,2945000.0
+42.0,Male,Master's,Project Engineer,15.0,3207000.0
+46.0,Male,Master's,Director of Marketing,18.0,4015000.0
+24.0,Male,Bachelor's,Sales Representative,0.0,1222000.0
+29.0,Female,Bachelor's,Junior Project Manager,2.0,1418000.0
+42.0,Female,PhD,Senior Marketing Manager,17.0,3731000.0
+50.0,Female,Bachelor's,Supply Chain Analyst,22.0,3229000.0
+47.0,Male,PhD,Senior Data Analyst,19.0,3840000.0
+50.0,Female,PhD,Director of Human Resources,23.0,4342000.0
+47.0,Male,PhD,Senior Data Analyst,18.0,3927000.0
+50.0,Female,PhD,Director of Sales and Marketing,22.0,4385000.0
+35.0,Male,Master's,Senior Software Developer,10.0,2815000.0
+40.0,Male,Bachelor's,Senior Financial Analyst,13.0,3404000.0
+23.0,Female,Master's,Junior Research Scientist,0.0,1571000.0
+29.0,Male,Bachelor's,Junior Business Analyst,2.5,1505000.0
+28.0,Male,Bachelor's,Junior Business Analyst,1.0,1331000.0
+33.0,Female,Master's,Senior Financial Analyst,6.0,2618000.0
+31.0,Female,Bachelor's,Junior Financial Analyst,3.0,1505000.0
+30.0,Female,Bachelor's,Content Marketing Manager,2.0,1745000.0
+32.0,Male,Bachelor's,Software Engineer,5.0,2575000.0
+21.0,Male,Bachelor's,Junior Business Development Associate,0.5,1353000.0
+26.0,Female,Master's,Junior Marketing Specialist,3.0,1462000.0
+36.0,Female,Bachelor's,Senior Marketing Manager,8.0,2618000.0
+39.0,Female,Bachelor's,Administrative Assistant,10.0,1745000.0
+40.0,Female,Master's,Senior Marketing Manager,13.0,2902000.0
+31.0,Female,Bachelor's,Junior Financial Analyst,3.0,1636000.0
+41.0,Male,Bachelor's,Senior Product Manager,14.0,3818000.0
+27.0,Female,Master's,Junior UX Designer,1.5,1527000.0
+29.0,Female,Bachelor's,Sales Associate,3.0,1418000.0
+31.0,Female,Bachelor's,Social Media Manager,5.0,1680000.0
+26.0,Male,Bachelor's,Junior Accountant,2.0,1375000.0
+27.0,Female,Master's,Junior Research Scientist,0.5,1549000.0
+42.0,Female,PhD,Senior Marketing Manager,13.0,3622000.0
+31.0,Female,Bachelor's,Customer Service Representative,5.0,1527000.0
+27.0,Male,Bachelor's,Junior Operations Analyst,0.5,1375000.0
+42.0,Female,Master's,Senior Graphic Designer,15.0,2945000.0
+28.0,Female,Bachelor's,Junior Project Manager,0.0,1462000.0
+21.0,Female,Bachelor's,Junior Designer,0.5,1462000.0
+35.0,Female,Bachelor's,Senior Marketing Analyst,8.0,2400000.0
+24.0,Male,Bachelor's,Junior Developer,1.5,1353000.0
+40.0,Female,Master's,Senior Training Specialist,13.0,3055000.0
+41.0,Female,Master's,Project Manager,16.0,3687000.0
+29.0,Female,Bachelor's,Junior Project Manager,2.0,1484000.0
+26.0,Female,Master's,Junior Marketing Specialist,2.5,1505000.0
+30.0,Female,Bachelor's,Junior Marketing Coordinator,1.0,1549000.0
+37.0,Female,Master's,Public Relations Manager,8.0,2400000.0
+24.0,Male,Bachelor's,Junior Sales Representative,0.0,1200000.0
+41.0,Male,Bachelor's,Senior Operations Manager,11.0,2684000.0
+46.0,Female,Master's,Senior Marketing Manager,16.0,3905000.0
+44.0,Male,Bachelor's,Senior Sales Manager,15.0,3425000.0
+36.0,Female,Bachelor's,Senior Financial Manager,8.0,3142000.0
+42.0,Female,Master's,Senior Human Resources Manager,14.0,3011000.0
+22.0,Female,Bachelor's,Junior Sales Representative,1.0,1375000.0
+23.0,Female,Bachelor's,Customer Success Rep,0.0,1353000.0
+45.0,Female,PhD,Senior Product Designer,15.0,3818000.0
+35.0,Female,Master's,Senior Financial Advisor,7.0,2662000.0
+21.0,Male,Bachelor's,Junior Financial Analyst,0.5,1353000.0
+49.0,Male,Master's,Director of Marketing,23.0,4713000.0
+30.0,Male,Bachelor's,Junior Advertising Coordinator,3.0,1527000.0
+41.0,Female,Bachelor's,Senior Sales Representative,13.0,2858000.0
+33.0,Male,Bachelor's,Web Developer,6.0,1964000.0
+23.0,Female,Master's,Junior UX Designer,0.0,1571000.0
+26.0,Female,Bachelor's,Customer Success Rep,1.0,1440000.0
+21.0,Male,Bachelor's,Junior Accountant,0.5,1244000.0
+23.0,Female,Bachelor's,Customer Success Rep,0.0,1375000.0
+41.0,Female,Bachelor's,Senior Marketing Manager,13.0,3513000.0
+50.0,Female,Bachelor's,Customer Service Manager,20.0,3229000.0
+31.0,Male,Bachelor's,Junior Operations Analyst,4.0,1680000.0
+21.0,Female,Bachelor's,Junior Project Manager,0.5,1353000.0
+40.0,Female,Bachelor's,Training Specialist,13.0,2051000.0
+39.0,Female,Master's,Senior Training Specialist,12.0,2815000.0
+32.0,Male,Bachelor's,Junior Product Manager,4.0,1898000.0
+24.0,Male,Bachelor's,Junior Developer,0.0,1440000.0
+22.0,Male,Bachelor's,Junior Business Analyst,0.5,1353000.0
+48.0,Male,PhD,Director of Operations,20.0,4364000.0
+38.0,Female,Master's,Digital Marketing Manager,10.0,2553000.0
+35.0,Male,PhD,Principal Scientist,10.0,3120000.0
+31.0,Male,Bachelor's,Junior Marketing Coordinator,3.0,1745000.0
+23.0,Female,Bachelor's,Marketing Coordinator,0.0,1484000.0
+24.0,Male,Bachelor's,Junior Sales Representative,0.0,1244000.0
+27.0,Male,Bachelor's,Junior Accountant,1.0,1287000.0
+27.0,Male,Bachelor's,Junior Financial Analyst,1.0,1440000.0
+50.0,Female,Master's,Director of Finance,20.0,4473000.0
+26.0,Male,Bachelor's,Help Desk Analyst,0.0,1331000.0
+41.0,Male,Bachelor's,Senior Financial Analyst,14.0,3491000.0
+24.0,Male,Bachelor's,Junior Developer,1.0,1418000.0
+48.0,Female,Master's,Senior HR Manager,19.0,3775000.0
+44.0,Male,PhD,Senior Manager,14.0,3622000.0
+41.0,Female,Bachelor's,Senior Project Manager,10.0,3033000.0
+44.0,Male,Bachelor's,Senior Software Engineer,14.0,3382000.0
+40.0,Female,Bachelor's,Senior Marketing Manager,11.0,3360000.0
+34.0,Male,Bachelor's,Senior Product Manager,7.0,2618000.0
+29.0,Female,Bachelor's,Junior Sales Representative,1.5,1418000.0
+30.0,Male,Bachelor's,Network Engineer,4.0,1833000.0
+32.0,Male,Bachelor's,Junior Sales Representative,3.0,1527000.0
+28.0,Male,Bachelor's,Junior Business Development Associate,2.5,1309000.0
+50.0,Female,Master's,Director of Human Resources,19.0,4582000.0
+41.0,Female,Master's,Project Manager,14.0,3273000.0
+37.0,Female,Bachelor's,Senior Business Analyst,8.0,2793000.0
+29.0,Male,Bachelor's,Junior Marketing Coordinator,3.0,1462000.0
+41.0,Female,Bachelor's,Office Manager,16.0,1942000.0
+21.0,Male,Bachelor's,Junior Business Development Associate,0.0,1396000.0
+21.0,Female,Bachelor's,Junior Marketing Coordinator,0.5,1462000.0
+39.0,Female,Bachelor's,Senior Account Executive,12.0,2618000.0
+29.0,Female,Bachelor's,Social Media Manager,4.0,1658000.0
+36.0,Male,Bachelor's,Senior Marketing Analyst,7.0,2356000.0
+28.0,Female,Bachelor's,Social Media Specialist,4.0,1484000.0
+48.0,Male,Master's,Director of Marketing,21.0,4582000.0
+38.0,Female,Master's,Public Relations Manager,10.0,2509000.0
+30.0,Female,Bachelor's,Sales Associate,3.0,1418000.0
+42.0,Female,PhD,Senior Data Scientist,14.0,3513000.0
+21.0,Female,Bachelor's,Junior Project Manager,0.0,1396000.0
+46.0,Male,PhD,Senior Research Scientist,20.0,3556000.0
+24.0,Male,Bachelor's,Customer Service Rep,0.0,1287000.0
+49.0,Male,Master's,Director of Marketing,21.0,4713000.0
+28.0,Male,Master's,Software Developer,1.0,2051000.0
+49.0,Female,Master's,Director of Marketing,21.0,4473000.0
+33.0,Male,Bachelor's,Software Engineer,5.0,2662000.0
+50.0,Female,Master's,Senior Financial Analyst,20.0,4015000.0
+24.0,Male,Bachelor's,Help Desk Analyst,0.0,1309000.0
+30.0,Female,Bachelor's,Sales Associate,3.0,1440000.0
+47.0,Male,Master's,Director of Marketing,20.0,4538000.0
+32.0,Male,Bachelor's,Junior Product Manager,4.0,1964000.0
+29.0,Male,Bachelor's,Junior Software Engineer,4.0,1462000.0
+23.0,Male,Bachelor's,Customer Service Rep,0.0,1375000.0
+25.0,Male,Bachelor's,Junior Business Development Associate,0.0,1244000.0
+40.0,Female,Master's,Data Analyst,13.0,2291000.0
+33.0,Male,Bachelor's,Senior Operations Coordinator,5.0,2575000.0
+43.0,Male,Bachelor's,Senior Software Engineer,12.0,3142000.0
+45.0,Male,PhD,Senior Data Engineer,16.0,3818000.0
+37.0,Female,Bachelor's,Administrative Assistant,10.0,1724000.0
+35.0,Male,Bachelor's,Sales Manager,9.0,2618000.0
+47.0,Male,Master's,Senior Project Manager,22.0,3709000.0
+29.0,Male,Bachelor's,Marketing Analyst,1.0,1724000.0
+26.0,Male,Bachelor's,Junior Accountant,3.0,1418000.0
+44.0,Male,Bachelor's,Senior Project Manager,17.0,3731000.0
+28.0,Male,Bachelor's,Junior Account Manager,2.0,1505000.0
+39.0,Female,Bachelor's,Marketing Specialist,10.0,1964000.0
+40.0,Female,PhD,Senior Marketing Director,15.0,3862000.0
+41.0,Female,Master's,Senior Human Resources Manager,12.0,3404000.0
+37.0,Male,Master's,Senior Business Analyst,9.0,2836000.0
+23.0,Male,Bachelor's,Junior Account Manager,0.0,1440000.0
+24.0,Male,Bachelor's,Sales Representative,0.0,1200000.0
+44.0,Female,PhD,Senior Product Designer,19.0,3578000.0
+24.0,Male,Bachelor's,Junior Sales Representative,0.0,1222000.0
+32.0,Female,Bachelor's,Junior Marketing Manager,4.0,1833000.0
+33.0,Male,Master's,Senior Operations Manager,8.0,3404000.0
+42.0,Male,Bachelor's,Senior Operations Manager,11.0,2924000.0
+42.0,Female,Master's,Product Manager,12.0,3164000.0
+44.0,Male,PhD,Senior Data Engineer,14.0,3338000.0
+29.0,Female,Bachelor's,Junior Business Development Associate,1.5,1309000.0
+46.0,Male,Bachelor's,IT Manager,19.0,3142000.0
+35.0,Female,Master's,Senior Financial Advisor,7.0,2684000.0
+36.0,Male,Bachelor's,Senior Financial Analyst,6.0,2269000.0
+28.0,Female,Bachelor's,Copywriter,3.0,1505000.0
+35.0,Male,Master's,Senior Product Manager,10.0,3164000.0
+46.0,Male,PhD,Senior Research Scientist,20.0,3578000.0
+27.0,Male,Bachelor's,Junior Customer Support Specialist,4.0,1309000.0
+43.0,Female,PhD,Senior Data Scientist,17.0,3971000.0
+36.0,Male,Master's,Senior Business Development Manager,11.0,3164000.0
+40.0,Female,Master's,Senior Human Resources Manager,13.0,3098000.0
+40.0,Male,Bachelor's,Senior Marketing Specialist,11.0,3251000.0
+42.0,Female,Bachelor's,Senior Project Manager,12.0,3164000.0
+40.0,Female,Master's,Project Manager,15.0,3425000.0
+31.0,Male,Bachelor's,Junior Marketing Specialist,4.0,1615000.0
+34.0,Male,Master's,Product Marketing Manager,8.0,2705000.0
+43.0,Female,Master's,Senior Graphic Designer,17.0,3120000.0
+42.0,Male,Master's,Director of Marketing,16.0,4189000.0
+30.0,Female,Bachelor's,Junior Sales Representative,1.5,1484000.0
+50.0,Female,Master's,Senior Financial Analyst,19.0,3578000.0
+38.0,Male,Bachelor's,Software Project Manager,11.0,2924000.0
+23.0,Female,Master's,Junior Data Scientist,0.0,1440000.0
+28.0,Female,Master's,Junior Research Scientist,1.5,1702000.0
+38.0,Male,Bachelor's,Customer Service Manager,11.0,2291000.0
+35.0,Female,Bachelor's,Senior Marketing Manager,7.0,2618000.0
+31.0,Male,Bachelor's,Junior Operations Analyst,3.0,1636000.0
+46.0,Male,Master's,Director of Business Development,19.0,4145000.0
+27.0,Male,Bachelor's,Junior Business Development Associate,2.5,1331000.0
+42.0,Female,PhD,Senior Marketing Manager,14.0,3753000.0
+33.0,Male,Bachelor's,Junior Marketing Specialist,5.0,2073000.0
+47.0,Male,PhD,Senior Data Scientist,22.0,4364000.0
+47.0,Male,Master's,VP of Finance,20.0,5280000.0
+43.0,Female,Master's,Creative Director,16.0,3098000.0
+33.0,Male,Master's,Product Designer,6.0,2509000.0
+44.0,Female,PhD,Senior Business Analyst,15.0,3731000.0
+40.0,Female,Bachelor's,Senior Sales Representative,13.0,2727000.0
+28.0,Male,Bachelor's,Junior Sales Representative,3.0,1331000.0
+43.0,Female,PhD,Senior Data Scientist,15.0,3796000.0
+27.0,Female,Master's,Junior Research Scientist,2.5,1658000.0
+35.0,Male,Bachelor's,Senior Marketing Coordinator,7.0,2291000.0
+44.0,Female,Master's,Director of Marketing,15.0,4233000.0
+21.0,Male,Bachelor's,Junior Sales Representative,0.0,1309000.0
+50.0,Female,Master's,Senior HR Manager,21.0,4015000.0
+35.0,Male,Master's,Product Manager,7.0,2771000.0
+29.0,Male,Bachelor's,Marketing Analyst,3.0,1636000.0
+47.0,Female,Master's,Director of HR,19.0,4124000.0
+32.0,Female,Bachelor's,Marketing Coordinator,4.0,1636000.0
+24.0,Male,Bachelor's,Customer Service Rep,0.0,1331000.0
+42.0,Female,Master's,Product Manager,12.0,3120000.0
+33.0,Male,Bachelor's,Senior Operations Coordinator,6.0,2465000.0
+42.0,Female,Bachelor's,Senior Project Coordinator,13.0,2684000.0
+22.0,Male,Bachelor's,Junior Business Analyst,0.5,1309000.0
+49.0,Female,Master's,Senior Financial Analyst,18.0,3709000.0
+45.0,Male,PhD,Senior Data Scientist,17.0,4102000.0
+49.0,Male,Master's,Director of Product Management,23.0,4931000.0
+28.0,Male,Bachelor's,Junior Sales Representative,1.0,1222000.0
+24.0,Male,Bachelor's,Junior Software Developer,0.0,1287000.0
+27.0,Female,Master's,Junior Research Scientist,1.5,1636000.0
+33.0,Male,Master's,Product Designer,6.0,2640000.0
+38.0,Female,Bachelor's,Senior Project Manager,10.0,3360000.0
+48.0,Male,Bachelor's,Sales Executive,20.0,4080000.0
+40.0,Female,Bachelor's,Training Specialist,14.0,1985000.0
+36.0,Female,Master's,Senior HR Generalist,7.0,2465000.0
+41.0,Female,Bachelor's,Senior Marketing Manager,14.0,3513000.0
+27.0,Male,Bachelor's,Junior Customer Support Specialist,2.0,1375000.0
+24.0,Male,Bachelor's,Technical Writer,0.0,1418000.0
+27.0,Male,Bachelor's,Customer Success Manager,2.0,1418000.0
+33.0,Male,Bachelor's,Junior Business Analyst,5.0,1833000.0
+42.0,Female,Master's,Senior Graphic Designer,15.0,3142000.0
+36.0,Female,Bachelor's,Senior Marketing Manager,9.0,2836000.0
+46.0,Male,Master's,Director of Engineering,20.0,4342000.0
+38.0,Male,Bachelor's,Senior Marketing Analyst,9.0,2618000.0
+40.0,Female,Master's,Data Analyst,12.0,2269000.0
+39.0,Male,PhD,Senior Engineer,12.0,3055000.0
+34.0,Female,Bachelor's,Junior Operations Analyst,7.0,1745000.0
+30.0,Female,Bachelor's,Digital Content Producer,2.0,1658000.0
+32.0,Male,Bachelor's,Junior Marketing Specialist,3.0,2073000.0
+42.0,Female,Bachelor's,Sales Manager,17.0,2705000.0
+25.0,Male,Bachelor's,Junior Accountant,0.0,1287000.0
+21.0,Male,Bachelor's,Junior Sales Representative,0.0,1331000.0
+33.0,Female,Bachelor's,Junior Marketing Manager,6.0,1942000.0
+34.0,Male,Bachelor's,Junior Marketing Specialist,7.0,2356000.0
+35.0,Male,Bachelor's,Senior Project Coordinator,8.0,2596000.0
+42.0,Female,PhD,Senior Consultant,13.0,3251000.0
+29.0,Female,Bachelor's,Junior Marketing Specialist,1.0,1418000.0
+32.0,Male,Bachelor's,Junior Marketing Coordinator,3.0,1745000.0
+23.0,Male,Bachelor's,Help Desk Analyst,0.0,1265000.0
+31.0,Female,Bachelor's,Junior HR Coordinator,2.0,1309000.0
+46.0,Male,PhD,Senior Researcher,18.0,3796000.0
+21.0,Male,Bachelor's,Junior Accountant,0.0,1244000.0
+43.0,Male,Master's,Project Engineer,14.0,2967000.0
+21.0,Female,Bachelor's,Junior Business Development Associate,0.5,1287000.0
+43.0,Female,PhD,Senior HR Manager,17.0,3927000.0
+40.0,Male,Master's,Financial Manager,12.0,3622000.0
+25.0,Female,Master's,Junior Research Scientist,0.0,1462000.0
+21.0,Male,Bachelor's,Junior Customer Support Specialist,0.0,1244000.0
+21.0,Male,Bachelor's,Junior Business Analyst,0.5,1331000.0
+49.0,Male,Master's,Operations Director,19.0,5149000.0
+31.0,Male,Master's,Senior Software Engineer,6.0,2596000.0
+46.0,Female,Master's,Senior Marketing Manager,18.0,3884000.0
+34.0,Female,Bachelor's,Junior Operations Analyst,7.0,1702000.0
+25.0,Male,Bachelor's,Junior Business Development Associate,0.5,1287000.0
+42.0,Female,Master's,Senior Marketing Manager,15.0,3033000.0
+49.0,Female,Master's,Director of Marketing,22.0,4582000.0
+38.0,Male,PhD,Senior Scientist,10.0,3098000.0
+26.0,Male,Bachelor's,Junior Account Manager,1.0,1418000.0
+29.0,Female,Bachelor's,Junior Designer,2.0,1418000.0
+34.0,Female,Bachelor's,Junior Operations Manager,5.0,2160000.0
+29.0,Female,Bachelor's,Digital Content Producer,1.0,1527000.0
+46.0,Female,PhD,Senior Product Designer,15.0,3709000.0
+32.0,Male,Bachelor's,Junior HR Generalist,4.0,1724000.0
+42.0,Male,Bachelor's,Senior Product Manager,16.0,3665000.0
+21.0,Male,Bachelor's,Junior Business Operations Analyst,0.5,1287000.0
+27.0,Male,Bachelor's,Customer Service Rep,2.0,1418000.0
+39.0,Female,Bachelor's,Senior Accountant,10.0,2335000.0
+22.0,Male,Bachelor's,Junior Operations Analyst,0.5,1353000.0
+21.0,Female,Bachelor's,Junior Project Manager,0.0,1353000.0
+33.0,Female,Bachelor's,Junior Marketing Manager,5.0,2138000.0
+29.0,Male,Bachelor's,Junior Web Designer,3.0,1527000.0
+31.0,Female,Bachelor's,Junior Copywriter,3.0,1527000.0
+49.0,Male,PhD,Principal Engineer,22.0,4560000.0
+32.0,Male,Bachelor's,Senior Product Development Manager,6.0,2749000.0
+24.0,Female,Bachelor's,Junior Marketing Analyst,1.5,1396000.0
+40.0,Female,Bachelor's,Office Manager,16.0,2051000.0
+34.0,Male,Bachelor's,Senior Marketing Coordinator,7.0,2269000.0
+27.0,Male,Bachelor's,Junior Account Manager,2.0,1527000.0
+23.0,Male,Bachelor's,Junior Accountant,0.0,1353000.0
+31.0,Female,Bachelor's,Junior Social Media Specialist,3.0,1527000.0
+37.0,Male,Bachelor's,Project Manager,10.0,2618000.0
+44.0,Male,Bachelor's,Supply Chain Manager,19.0,2967000.0
+30.0,Male,Bachelor's,IT Support,2.0,1636000.0
+50.0,Male,PhD,Director of Operations,21.0,4756000.0
+49.0,Female,Master's,Director of Human Capital,21.0,4473000.0
+50.0,Female,Master's,Director of Human Resources,21.0,4713000.0
+50.0,Female,Master's,Director of Human Capital,23.0,5018000.0
+26.0,Female,Master's,Junior Data Scientist,0.5,1593000.0
+25.0,Female,Bachelor's,Customer Success Rep,0.0,1396000.0
+29.0,Female,Bachelor's,Junior Sales Representative,2.5,1396000.0
+21.0,Female,Bachelor's,Junior Project Manager,0.0,1287000.0
+21.0,Female,Bachelor's,Junior Project Manager,0.0,1309000.0
+31.0,Female,Bachelor's,Digital Content Producer,4.0,1680000.0
+38.0,Female,Bachelor's,Senior Operations Manager,10.0,3447000.0
+41.0,Female,Master's,Project Manager,15.0,3578000.0
+49.0,Female,Master's,Senior HR Manager,19.0,3818000.0
+25.0,Male,Bachelor's,Junior Accountant,0.0,1375000.0
+50.0,Female,PhD,Director of Human Resources,21.0,4298000.0
+36.0,Female,Bachelor's,Senior Financial Analyst,7.0,2705000.0
+49.0,Female,Bachelor's,Operations Manager,22.0,3840000.0
+30.0,Female,Bachelor's,Junior Project Manager,3.0,1484000.0
+49.0,Female,PhD,Director of Operations,21.0,4342000.0
+46.0,Male,Master's,Director of Operations,20.0,4255000.0
+44.0,Male,Bachelor's,Senior IT Support Specialist,15.0,3055000.0
+30.0,Female,Bachelor's,Junior Social Media Manager,3.0,1527000.0
+37.0,Male,Bachelor's,Senior Business Development Manager,9.0,3055000.0
+33.0,Male,Bachelor's,Junior Web Developer,5.0,1636000.0
+44.0,Male,Bachelor's,Senior Software Engineer,15.0,3273000.0
+34.0,Female,Bachelor's,Junior Marketing Analyst,5.0,1855000.0
+32.0,Female,Bachelor's,Junior Financial Analyst,4.0,1724000.0
+47.0,Male,Master's,Director of Operations,19.0,4276000.0
+30.0,Male,Bachelor's,Sales Manager,3.0,2291000.0
+49.0,Female,Master's,Director of Operations,21.0,4473000.0
+41.0,Female,Master's,Senior Marketing Analyst,14.0,2727000.0
+27.0,Male,Bachelor's,Junior Business Analyst,1.0,1484000.0
+27.0,Male,Bachelor's,Junior Operations Analyst,0.0,1244000.0
+25.0,Male,Bachelor's,Junior Product Manager,0.0,1440000.0
+33.0,Male,Bachelor's,Senior Product Manager,6.0,2487000.0
+49.0,Female,Master's,Senior HR Manager,18.0,4058000.0
+34.0,Female,Bachelor's,Junior Operations Analyst,5.0,2051000.0
+44.0,Male,Bachelor's,Operations Manager,15.0,3033000.0
+22.0,Male,Bachelor's,Junior Business Analyst,0.0,1331000.0
+25.0,Female,Master's,UX Researcher,0.0,1964000.0
+27.0,Male,Bachelor's,Junior Business Development Associate,1.5,1244000.0
+36.0,Female,Bachelor's,Senior Marketing Analyst,8.0,2422000.0
+47.0,Male,Master's,Director of Operations,21.0,4778000.0
+33.0,Male,Bachelor's,Senior Product Manager,5.0,2400000.0
+31.0,Female,Bachelor's,Junior Business Development Associate,4.0,1549000.0
+36.0,Male,Bachelor's,Senior Operations Manager,8.0,2618000.0
+50.0,Female,Master's,Senior HR Manager,19.0,3796000.0
+27.0,Male,Bachelor's,Junior Software Developer,2.0,1309000.0
+34.0,Male,Bachelor's,Senior Business Development Manager,7.0,2422000.0
+44.0,Male,Bachelor's,Senior Project Manager,18.0,3796000.0
+31.0,Male,Bachelor's,Junior Accountant,3.0,1680000.0
+39.0,Female,Bachelor's,Senior Account Manager,13.0,3142000.0
+30.0,Female,Bachelor's,Junior Copywriter,3.0,1527000.0
+46.0,Male,PhD,Senior Manager,21.0,4407000.0
+26.0,Male,Bachelor's,Junior Accountant,3.0,1440000.0
+44.0,Male,Master's,Director of Sales,19.0,4451000.0
+46.0,Male,Master's,Director of Marketing,17.0,4015000.0
+43.0,Male,Bachelor's,Senior IT Project Manager,14.0,3382000.0
+46.0,Male,PhD,Senior Data Scientist,20.0,4276000.0
+35.0,Female,Bachelor's,Recruiter,9.0,1855000.0
+47.0,Male,Master's,Director of Marketing,17.0,3796000.0
+25.0,Male,Bachelor's,Junior Accountant,1.0,1287000.0
+36.0,Female,Bachelor's,Senior Marketing Manager,7.0,2749000.0
+39.0,Male,PhD,Senior Engineer,12.0,3316000.0
+24.0,Female,Master's,Junior UX Designer,0.0,1505000.0
+37.0,Male,Bachelor's,Senior Marketing Specialist,8.0,2684000.0
+25.0,Male,Bachelor's,Technical Writer,1.0,1440000.0
+32.0,Male,Bachelor's,Account Manager,6.0,2313000.0
+22.0,Male,Bachelor's,Junior Business Analyst,1.0,1462000.0
+35.0,Female,Bachelor's,Senior Marketing Specialist,8.0,2509000.0
+32.0,Male,Bachelor's,Junior Web Developer,3.0,1571000.0
+49.0,Female,PhD,Director of Operations,20.0,4015000.0
+28.0,Female,Bachelor's,Junior Designer,2.0,1375000.0
+40.0,Female,Bachelor's,Event Coordinator,12.0,1833000.0
+48.0,Female,Bachelor's,HR Manager,17.0,3404000.0
+23.0,Female,Master's,UX Researcher,0.0,1876000.0
+43.0,Female,Bachelor's,Senior Project Manager,12.0,3076000.0
+35.0,Male,Master's,Senior Software Developer,9.0,2945000.0
+44.0,Male,PhD,Research Director,15.0,4407000.0
+33.0,Female,Bachelor's,Junior Marketing Analyst,4.0,1942000.0
+22.0,Male,Bachelor's,Junior Account Manager,0.0,1484000.0
+23.0,Male,Bachelor's,Junior Developer,0.0,1375000.0
+25.0,Male,Bachelor's,Junior Accountant,2.0,1418000.0
+35.0,Female,Master's,Senior Financial Advisor,6.0,2378000.0
+21.0,Female,Bachelor's,Junior Project Manager,0.5,1331000.0
+49.0,Female,PhD,Director of Operations,22.0,4124000.0
+50.0,Male,Bachelor's,CEO,25.0,6000000.0
+45.0,Male,Bachelor's,Sales Operations Manager,18.0,3098000.0
+21.0,Female,Bachelor's,Junior Project Manager,0.0,1331000.0
+27.0,Female,Master's,UX Researcher,1.0,1942000.0
+50.0,Female,Bachelor's,Operations Manager,23.0,4124000.0
+44.0,Male,PhD,Senior Data Analyst,16.0,3600000.0
+44.0,Female,PhD,Senior Product Designer,15.0,3818000.0
+24.0,Female,Bachelor's,Junior Marketing Analyst,1.5,1353000.0
+38.0,Female,Bachelor's,Senior Account Executive,12.0,2815000.0
+27.0,Female,Master's,UX Researcher,3.0,2051000.0
+35.0,Female,Bachelor's,Recruiter,9.0,1811000.0
+39.0,Female,Bachelor's,Senior Marketing Manager,10.0,2727000.0
+25.0,Male,Bachelor's,Junior Accountant,0.0,1331000.0
+39.0,Female,Bachelor's,Senior Sales Representative,13.0,2487000.0
+40.0,Female,Bachelor's,Event Coordinator,12.0,1855000.0
+43.0,Female,PhD,Senior UX Designer,15.0,4058000.0
+39.0,Female,Bachelor's,Senior Business Analyst,10.0,2924000.0
+42.0,Male,Bachelor's,Senior Operations Manager,12.0,2989000.0
+28.0,Female,Bachelor's,Junior Business Development Associate,0.5,1244000.0
+22.0,Male,Bachelor's,Junior Business Analyst,0.5,1396000.0
+29.0,Female,Bachelor's,Digital Content Producer,1.0,1571000.0
+27.0,Male,Bachelor's,Junior Software Developer,3.0,1353000.0
+45.0,Female,Master's,Senior HR Manager,14.0,3600000.0
+41.0,Female,Master's,Senior Graphic Designer,15.0,2902000.0
+24.0,Male,Bachelor's,Junior Account Manager,0.0,1440000.0
+38.0,Male,PhD,Senior Scientist,10.0,2880000.0
+42.0,Male,Master's,Project Engineer,13.0,2945000.0
+45.0,Female,Master's,Senior HR Manager,13.0,3469000.0
+43.0,Male,Bachelor's,Senior Software Engineer,12.0,3316000.0
+43.0,Female,PhD,Senior Scientist,14.0,3447000.0
+25.0,Female,Bachelor's,Customer Success Rep,0.0,1375000.0
+50.0,Female,PhD,Director of Sales and Marketing,22.0,4473000.0
+23.0,Female,Master's,UX Researcher,0.0,1789000.0
+50.0,Female,Bachelor's,Operations Manager,22.0,4036000.0
+24.0,Male,Bachelor's,Junior Accountant,1.0,1375000.0
+36.0,Female,Bachelor's,Senior Marketing Analyst,8.0,2400000.0
+41.0,Female,Bachelor's,Senior Marketing Coordinator,11.0,2509000.0
+46.0,Male,Master's,Director of Finance,20.0,4189000.0
+37.0,Male,Bachelor's,Software Project Manager,9.0,2618000.0
+26.0,Male,Bachelor's,Junior Sales Representative,0.0,1287000.0
+27.0,Male,Bachelor's,Customer Service Rep,2.0,1440000.0
+47.0,Male,PhD,Research Scientist,23.0,4058000.0
+27.0,Male,Bachelor's,Junior Business Development Associate,1.0,1418000.0
+48.0,Male,Master's,VP of Operations,20.0,4975000.0
+30.0,Male,Bachelor's,Junior Marketing Specialist,3.0,1396000.0
+39.0,Male,Master's,Senior IT Consultant,9.0,3076000.0
+23.0,Male,Bachelor's,Junior Customer Support Specialist,0.0,1244000.0
+22.0,Female,Bachelor's,Junior Marketing Analyst,0.0,1244000.0
+42.0,Female,PhD,Senior Marketing Manager,17.0,3644000.0
+47.0,Male,PhD,Senior Data Analyst,20.0,4145000.0
+34.0,Male,Master's,Senior Operations Manager,7.0,3033000.0
+29.0,Female,Bachelor's,Junior Marketing Coordinator,1.0,1462000.0
+34.0,Male,Bachelor's,Senior Operations Coordinator,7.0,2509000.0
+33.0,Male,Bachelor's,Junior Sales Representative,3.0,1418000.0
+27.0,Male,Bachelor's,Junior Operations Analyst,0.0,1265000.0
+30.0,Male,Bachelor's,Network Engineer,3.0,1855000.0
+28.0,Female,Bachelor's,Junior Project Manager,0.0,1287000.0
+24.0,Female,Master's,Junior Marketing Specialist,1.5,1418000.0
+27.0,Female,Master's,Junior Research Scientist,0.5,1593000.0
+40.0,Male,Bachelor's,Senior Financial Analyst,11.0,3469000.0
+50.0,Female,Master's,Director of Operations,21.0,4102000.0
+30.0,Female,Bachelor's,Junior Recruiter,3.0,1440000.0
+35.0,Female,Bachelor's,Senior Financial Manager,8.0,2509000.0
+42.0,Female,Master's,Data Analyst,13.0,2378000.0
+45.0,Male,Bachelor's,Senior IT Support Specialist,14.0,2967000.0
+46.0,Male,Master's,Director of Business Development,19.0,4036000.0
+50.0,Female,PhD,Director of Sales and Marketing,23.0,4102000.0
+36.0,Male,Bachelor's,IT Support Specialist,7.0,1855000.0
+39.0,Female,Bachelor's,Marketing Specialist,11.0,2116000.0
+31.0,Female,Bachelor's,Junior Social Media Manager,5.0,1549000.0
+22.0,Female,Bachelor's,Junior HR Coordinator,0.0,1331000.0
+44.0,Male,Bachelor's,Operations Manager,16.0,3273000.0
+37.0,Male,Bachelor's,Customer Service Manager,11.0,2247000.0
+32.0,Male,Bachelor's,Junior Web Developer,5.0,1571000.0
+38.0,Female,Master's,Public Relations Manager,10.0,2444000.0
+48.0,Male,Master's,Director of Marketing,21.0,4604000.0
+39.0,Female,Bachelor's,Senior Sales Representative,11.0,2640000.0
+23.0,Male,Bachelor's,Junior Sales Representative,0.0,1309000.0
+44.0,Female,Master's,Senior HR Manager,13.0,3338000.0
+45.0,Male,PhD,Senior Data Engineer,16.0,3818000.0
+29.0,Female,Bachelor's,Junior Recruiter,3.0,1527000.0
+30.0,Female,Bachelor's,Junior Marketing Coordinator,3.0,1484000.0
+27.0,Male,Bachelor's,Junior Software Developer,2.0,1353000.0
+31.0,Female,Bachelor's,Junior Business Development Associate,3.0,1636000.0
+23.0,Male,Bachelor's,Junior Customer Support Specialist,0.0,1222000.0
+35.0,Female,Bachelor's,Senior Marketing Analyst,8.0,2400000.0
+48.0,Female,Master's,Senior HR Manager,19.0,4124000.0
+42.0,Male,Bachelor's,Senior IT Project Manager,13.0,3360000.0
+30.0,Female,Bachelor's,Social Media Manager,4.0,1745000.0
+31.0,Female,Bachelor's,Marketing Coordinator,6.0,1680000.0
+36.0,Male,Master's,Senior Business Development Manager,12.0,3338000.0
+37.0,Male,Master's,Senior Business Development Manager,11.0,3185000.0
+39.0,Female,Bachelor's,Senior Accountant,12.0,2247000.0
+38.0,Female,Bachelor's,Senior Project Manager,9.0,3164000.0
+37.0,Female,Master's,Senior Marketing Analyst,8.0,2356000.0
+28.0,Male,Bachelor's,Junior Business Analyst,0.0,1462000.0
+39.0,Female,Bachelor's,Event Coordinator,12.0,1767000.0
+28.0,Female,Bachelor's,Social Media Specialist,3.0,1527000.0
+25.0,Male,Bachelor's,Junior Sales Representative,0.0,1309000.0
+24.0,Male,Bachelor's,Junior Business Development Associate,0.0,1287000.0
+29.0,Female,Bachelor's,Junior Project Manager,1.0,1396000.0
+21.0,Female,Bachelor's,Junior HR Coordinator,0.5,1396000.0
+44.0,Male,Master's,Senior Software Developer,15.0,3316000.0
+33.0,Male,Bachelor's,Junior Business Analyst,4.0,1855000.0
+37.0,Male,Bachelor's,Senior Marketing Specialist,8.0,2596000.0
+50.0,Female,Master's,Director of Operations,21.0,4080000.0
+40.0,Female,Master's,Senior Human Resources Specialist,12.0,3076000.0
+42.0,Male,Master's,Project Engineer,13.0,2924000.0
+43.0,Male,Bachelor's,Senior IT Support Specialist,14.0,3033000.0
+33.0,Male,Bachelor's,Junior Business Analyst,4.0,1855000.0
+26.0,Female,Master's,Junior Research Scientist,0.5,1636000.0
+30.0,Female,Bachelor's,Junior HR Coordinator,2.0,1418000.0
+22.0,Male,Bachelor's,Junior Business Operations Analyst,1.0,1309000.0
+37.0,Male,Bachelor's,Senior Product Manager,9.0,2749000.0
+43.0,Male,Master's,Director of Marketing,17.0,4036000.0
+26.0,Male,Bachelor's,Junior Software Developer,0.0,1222000.0
+28.0,Male,Bachelor's,Junior Software Engineer,1.0,1418000.0
+48.0,Male,PhD,Principal Engineer,20.0,4255000.0
+42.0,Female,PhD,Senior Data Scientist,15.0,3687000.0
+39.0,Female,Bachelor's,Senior Operations Manager,10.0,3164000.0
+50.0,Female,Master's,Senior HR Manager,21.0,3949000.0
+23.0,Male,Bachelor's,Help Desk Analyst,0.0,1309000.0
+42.0,Female,PhD,Senior Data Scientist,16.0,3775000.0
+33.0,Male,Bachelor's,Junior Financial Analyst,4.0,1745000.0
+39.0,Female,Bachelor's,Senior Business Analyst,10.0,3011000.0
+21.0,Male,Bachelor's,Junior Product Manager,0.0,1396000.0
+39.0,Female,Bachelor's,Senior Business Analyst,11.0,2815000.0
+50.0,Female,Master's,Director of Marketing,22.0,4538000.0
+43.0,Female,PhD,Senior Data Engineer,14.0,3927000.0
+25.0,Male,Bachelor's,Junior Accountant,1.0,1396000.0
+37.0,Male,Bachelor's,Sales Manager,10.0,2836000.0
+36.0,Male,Bachelor's,Senior Business Development Manager,8.0,2945000.0
+27.0,Female,Master's,Junior Research Scientist,0.5,1615000.0
+35.0,Male,Bachelor's,Senior Business Analyst,9.0,2618000.0
+30.0,Female,Bachelor's,Junior Marketing Coordinator,1.0,1615000.0
+36.0,Male,Master's,Senior Business Analyst,8.0,2727000.0
+31.0,Female,Bachelor's,Marketing Coordinator,6.0,1745000.0
+36.0,Male,Bachelor's,Junior Data Analyst,7.0,1855000.0
+29.0,Female,Bachelor's,Junior Operations Coordinator,0.0,1396000.0
+42.0,Male,Bachelor's,Senior Operations Manager,13.0,3098000.0
+48.0,Male,Master's,Director of Marketing,21.0,4473000.0
+29.0,Female,Bachelor's,Junior Operations Coordinator,2.0,1396000.0
+47.0,Male,PhD,Principal Engineer,18.0,4080000.0
+46.0,Male,PhD,Research Scientist,21.0,4102000.0
+35.0,Female,Master's,Senior Financial Advisor,8.0,2727000.0
+49.0,Female,Master's,Human Resources Director,20.0,4451000.0
+41.0,Male,Bachelor's,Senior Product Manager,15.0,4015000.0
+43.0,Female,PhD,Senior Marketing Manager,14.0,3600000.0
+25.0,Male,Bachelor's,Sales Representative,0.0,1200000.0
+50.0,Female,Master's,Director of Finance,19.0,4211000.0
+29.0,Male,Bachelor's,Marketing Analyst,2.0,1745000.0
+46.0,Male,Bachelor's,IT Manager,19.0,3164000.0
+36.0,Male,Master's,Senior Business Development Manager,12.0,3251000.0
+28.0,Female,Bachelor's,Junior Business Development Associate,1.5,1287000.0
+37.0,Male,Master's,Senior Software Architect,9.0,3164000.0
+36.0,Male,Bachelor's,Sales Manager,10.0,2924000.0
+28.0,Female,Master's,Junior Research Scientist,3.5,1724000.0
+37.0,Male,Bachelor's,Senior Business Development Manager,10.0,3164000.0
+38.0,Female,Bachelor's,Senior Human Resources Coordinator,11.0,2291000.0
+29.0,Male,Bachelor's,Junior Business Analyst,1.0,1353000.0
+33.0,Male,Bachelor's,Junior Business Analyst,4.0,1855000.0
+33.0,Male,Bachelor's,Junior Business Analyst,4.0,1898000.0
+45.0,Male,Bachelor's,Senior Software Engineer,15.0,3622000.0
+27.0,Male,Bachelor's,Junior Business Analyst,1.0,1396000.0
+39.0,Male,PhD,Senior Scientist,11.0,2945000.0
+41.0,Female,Master's,Senior Training Specialist,14.0,2793000.0
+49.0,Female,Master's,Director of HR,20.0,4582000.0
+48.0,Male,PhD,Director of Operations,21.0,4298000.0
+33.0,Female,Bachelor's,Junior Financial Analyst,6.0,1680000.0
+47.0,Female,Master's,Director of Marketing,19.0,4320000.0
+26.0,Male,Bachelor's,Junior Account Manager,2.0,1462000.0
+39.0,Female,Master's,Senior Project Coordinator,12.0,2356000.0
+49.0,Male,Master's,Operations Director,19.0,4778000.0
+38.0,Male,Bachelor's,Senior Marketing Analyst,10.0,2902000.0
+49.0,Male,Bachelor's,Sales Executive,22.0,4255000.0
+24.0,Male,Bachelor's,Customer Service Rep,0.0,1375000.0
+26.0,Female,Master's,Junior Data Scientist,2.5,1615000.0
+45.0,Female,PhD,Senior Product Designer,15.0,4255000.0
+41.0,Female,Master's,Senior Marketing Manager,13.0,2945000.0
+39.0,Female,Bachelor's,Senior Marketing Manager,11.0,3229000.0
+26.0,Male,Bachelor's,Technical Writer,0.0,1505000.0
+30.0,Female,Bachelor's,Junior Social Media Manager,3.0,1571000.0
+47.0,Male,Bachelor's,IT Manager,20.0,3229000.0
+30.0,Male,Bachelor's,Marketing Analyst,5.0,1724000.0
+48.0,Male,PhD,Senior Data Scientist,22.0,4713000.0
+39.0,Female,Bachelor's,Training Specialist,12.0,1942000.0
+40.0,Female,Bachelor's,Marketing Specialist,10.0,2073000.0
+29.0,Male,Bachelor's,Junior Business Development Associate,4.0,1462000.0
+41.0,Female,Master's,Creative Director,14.0,3229000.0
+40.0,Female,Bachelor's,Senior Sales Representative,12.0,2727000.0
+21.0,Male,Bachelor's,Junior Business Development Associate,0.5,1331000.0
+28.0,Female,Bachelor's,Junior Operations Manager,0.0,1265000.0
+27.0,Female,Bachelor's,Copywriter,2.0,1440000.0
+28.0,Female,Master's,Junior UX Designer,2.5,1505000.0
+21.0,Male,Bachelor's,Junior Software Developer,0.0,1222000.0
+47.0,Male,Bachelor's,Senior Sales Manager,20.0,3556000.0
+33.0,Male,Bachelor's,Senior Operations Coordinator,5.0,2509000.0
+30.0,Male,Master's,Data Scientist,5.0,2160000.0
+25.0,Male,Bachelor's,Sales Representative,1.0,1200000.0
+30.0,Female,Bachelor's,Junior Marketing Specialist,2.0,1462000.0
+32.0,Female,Master's,Marketing Manager,7.0,2509000.0
+34.0,Female,Bachelor's,HR Generalist,7.0,1855000.0
+39.0,Female,Bachelor's,Senior Marketing Manager,10.0,2815000.0
+25.0,Male,Bachelor's,Junior Account Manager,1.0,1462000.0
+23.0,Female,Bachelor's,Junior Marketing Analyst,0.5,1309000.0
+37.0,Male,Bachelor's,Senior Business Analyst,10.0,2858000.0
+40.0,Female,Bachelor's,Senior Marketing Coordinator,9.0,2465000.0
+48.0,Male,PhD,Senior Research Scientist,22.0,3862000.0
+49.0,Male,Bachelor's,Sales Executive,21.0,4036000.0
+38.0,Female,Bachelor's,Senior Accountant,11.0,2291000.0
+34.0,Male,Master's,Senior Operations Manager,8.0,3229000.0
+35.0,Male,Bachelor's,Sales Manager,7.0,2575000.0
+33.0,Female,Master's,Senior Financial Analyst,7.0,2618000.0
+29.0,Male,Bachelor's,Junior Marketing Coordinator,3.0,1418000.0
+45.0,Male,Master's,Director of Engineering,18.0,4516000.0
+35.0,Male,Bachelor's,Financial Analyst,6.0,1964000.0
+50.0,Female,Master's,Director of Finance,21.0,4364000.0
+46.0,Male,PhD,Research Director,18.0,4865000.0
+31.0,Female,Bachelor's,Junior Financial Analyst,3.0,1636000.0
+39.0,Female,Bachelor's,Office Manager,13.0,1811000.0
+30.0,Female,Bachelor's,Junior Operations Coordinator,3.0,1527000.0
+26.0,Male,Bachelor's,Junior Business Development Associate,0.0,1222000.0
+36.0,Male,Bachelor's,Senior Marketing Specialist,8.0,2618000.0
+44.0,Female,Master's,Senior Product Marketing Manager,14.0,3338000.0
+50.0,Female,Master's,Director of Marketing,22.0,4255000.0
+43.0,Male,Bachelor's,Senior Sales Manager,14.0,3098000.0
+35.0,Female,Bachelor's,Recruiter,8.0,1767000.0
+37.0,Female,Bachelor's,Senior Financial Analyst,8.0,2815000.0
+27.0,Female,Master's,Junior UX Designer,1.5,1484000.0
+25.0,Male,Bachelor's,Junior Customer Support Specialist,1.0,1309000.0
+41.0,Female,Master's,Data Analyst,14.0,2422000.0
+32.0,Male,Bachelor's,Junior Operations Analyst,4.0,1702000.0
+36.0,Female,Master's,Software Manager,11.0,2880000.0
+25.0,Male,Bachelor's,Help Desk Analyst,0.0,1287000.0
+22.0,Male,Bachelor's,Junior Business Analyst,0.5,1375000.0
+45.0,Male,PhD,Senior Data Scientist,17.0,4058000.0
+50.0,Female,Master's,Director of Marketing,21.0,4647000.0
+29.0,Female,Bachelor's,Junior Operations Manager,2.0,1375000.0
+37.0,Male,Bachelor's,Senior Marketing Specialist,8.0,2705000.0
+21.0,Male,Bachelor's,Junior Business Development Associate,0.0,1331000.0
+31.0,Male,Bachelor's,Junior Marketing Coordinator,3.0,1767000.0
+32.0,Female,Bachelor's,Junior Operations Analyst,4.0,2007000.0
+27.0,Male,Bachelor's,Customer Success Manager,1.0,1287000.0
+38.0,Male,PhD,Senior Engineer,12.0,2967000.0
+21.0,Male,Bachelor's,Junior Business Analyst,0.5,1396000.0
+24.0,Male,Bachelor's,Technical Writer,0.0,1440000.0
+41.0,Female,Bachelor's,Senior Marketing Manager,13.0,3425000.0
+27.0,Male,Bachelor's,Junior Software Engineer,2.0,1440000.0
+43.0,Female,PhD,Senior Marketing Manager,15.0,3600000.0
+32.0,Female,Bachelor's,Junior Operations Manager,4.0,1985000.0
+36.0,Male,Bachelor's,Senior Business Development Manager,9.0,2924000.0
+32.0,Female,Bachelor's,Junior Financial Analyst,5.0,1636000.0
+43.0,Female,Master's,Senior Graphic Designer,15.0,2858000.0
+44.0,Male,Master's,Director of Sales,18.0,4145000.0
+35.0,Male,Bachelor's,Senior Financial Manager,9.0,2727000.0
+37.0,Female,Bachelor's,Senior Financial Analyst,8.0,2684000.0
+29.0,Male,Bachelor's,Marketing Analyst,3.0,1658000.0
+45.0,Male,Bachelor's,Senior Software Engineer,13.0,3404000.0
+30.0,Female,Bachelor's,Junior Marketing Coordinator,2.0,1418000.0
+47.0,Male,Master's,Director of Finance,20.0,4255000.0
+45.0,Female,Master's,Director of Marketing,16.0,4473000.0
+40.0,Female,Bachelor's,Senior Marketing Manager,11.0,2793000.0
+38.0,Male,Bachelor's,Senior Financial Analyst,9.0,2618000.0
+25.0,Female,Master's,Junior Marketing Specialist,1.5,1418000.0
+37.0,Female,Master's,Public Relations Manager,10.0,2465000.0
+32.0,Male,Bachelor's,Web Developer,5.0,1920000.0
+35.0,Male,PhD,Principal Scientist,11.0,3120000.0
+49.0,Male,PhD,Director of Operations,21.0,4276000.0
+39.0,Male,Bachelor's,Senior Financial Analyst,12.0,3360000.0
+44.0,Male,Bachelor's,Senior Project Manager,17.0,3164000.0
+39.0,Female,Bachelor's,HR Manager,12.0,2182000.0
+21.0,Male,Bachelor's,Junior Business Development Associate,0.0,1353000.0
+44.0,Male,Bachelor's,Senior Software Engineer,14.0,3382000.0
+45.0,Female,PhD,Senior Data Scientist,16.0,3905000.0
+44.0,Female,Master's,Senior HR Manager,13.0,3535000.0
+25.0,Male,Bachelor's,Help Desk Analyst,1.0,1309000.0
+22.0,Female,Bachelor's,Junior HR Coordinator,0.5,1418000.0
+23.0,Male,Bachelor's,Junior Customer Support Specialist,0.0,1309000.0
+21.0,Female,Bachelor's,Junior Marketing Analyst,0.5,1309000.0
+31.0,Male,Bachelor's,Sales Manager,4.0,2291000.0
+34.0,Male,Bachelor's,Junior Web Developer,5.0,1571000.0
+40.0,Female,Bachelor's,Senior Account Manager,14.0,2945000.0
+36.0,Female,Bachelor's,Senior Marketing Analyst,9.0,2487000.0
+46.0,Male,PhD,Senior Manager,20.0,4255000.0
+39.0,Female,Bachelor's,Senior Sales Representative,11.0,2400000.0
+41.0,Female,Master's,Senior Human Resources Manager,13.0,3164000.0
+23.0,Female,Master's,UX Researcher,0.0,1898000.0
+22.0,Female,Bachelor's,Junior Operations Coordinator,1.0,1418000.0
+31.0,Male,Bachelor's,Junior Operations Analyst,3.0,1549000.0
+35.0,Female,Bachelor's,Sales Associate,5.0,1745000.0
+36.0,Male,Bachelor's,Sales Manager,10.0,2705000.0
+24.0,Female,Master's,UX Researcher,0.0,1964000.0
+50.0,Female,PhD,Director of Operations,23.0,4451000.0
+50.0,Female,Master's,Director of Operations,22.0,4538000.0
+47.0,Female,Master's,Director of HR,19.0,4298000.0
+24.0,Female,Bachelor's,Data Entry Clerk,0.0,1331000.0
+31.0,Female,Bachelor's,Junior Financial Analyst,3.0,1658000.0
+45.0,Male,Bachelor's,Senior Software Engineer,15.0,3600000.0
+21.0,Female,Bachelor's,Junior Marketing Specialist,0.5,1418000.0
+30.0,Female,Bachelor's,Junior HR Generalist,4.0,1505000.0
+23.0,Female,Master's,Junior Research Scientist,0.0,1636000.0
+47.0,Male,Master's,Director of Marketing,19.0,4385000.0
+42.0,Female,Bachelor's,Senior Project Manager,12.0,3382000.0
+39.0,Female,Bachelor's,Senior Marketing Manager,12.0,3338000.0
+50.0,Male,Bachelor's,CEO,26.0,5716000.0
+25.0,Male,Bachelor's,Junior Developer,2.0,1505000.0
+29.0,Female,Bachelor's,Junior Business Development Associate,1.5,1244000.0
+48.0,Male,Master's,Director of Product Management,21.0,4364000.0
+34.0,Male,Master's,Senior Software Developer,8.0,2836000.0
+48.0,Male,Master's,Director of Marketing,18.0,4058000.0
+45.0,Male,Bachelor's,Sales Operations Manager,18.0,2945000.0
+43.0,Male,Bachelor's,Operations Manager,15.0,3120000.0
+28.0,Female,Master's,UX Researcher,4.0,2029000.0
+24.0,Female,Bachelor's,Customer Success Rep,0.0,1331000.0
+22.0,Male,Bachelor's,Junior Business Analyst,1.0,1353000.0
+42.0,Male,Bachelor's,Senior Project Manager,14.0,3360000.0
+38.0,Female,Bachelor's,Senior Project Manager,11.0,3120000.0
+38.0,Female,Bachelor's,Recruiter,10.0,2204000.0
+50.0,Female,Master's,Director of Human Resources,19.0,4495000.0
+46.0,Male,PhD,Senior Data Scientist,21.0,4189000.0
+37.0,Male,Bachelor's,Customer Service Manager,11.0,2269000.0
+24.0,Female,Master's,Junior UX Designer,0.0,1440000.0
+37.0,Female,Bachelor's,Senior Business Analyst,9.0,3033000.0
+30.0,Female,Bachelor's,Event Coordinator,3.0,1484000.0
+42.0,Female,Bachelor's,Senior Project Coordinator,11.0,2640000.0
+41.0,Male,Master's,Project Engineer,12.0,2727000.0
+45.0,Male,Bachelor's,Senior Sales Manager,17.0,3491000.0
+23.0,Female,Master's,Junior Research Scientist,0.0,1505000.0
+31.0,Male,Bachelor's,Junior HR Generalist,4.0,1636000.0
+36.0,Male,Bachelor's,Junior Data Analyst,8.0,1898000.0
+33.0,Male,Master's,Senior Operations Manager,7.0,3055000.0
+23.0,Female,Master's,Junior UX Designer,0.0,1484000.0
+25.0,Male,Bachelor's,Customer Service Rep,1.0,1375000.0
+28.0,Male,Bachelor's,Junior Operations Analyst,1.5,1309000.0
+38.0,Female,Bachelor's,Senior Operations Coordinator,8.0,2967000.0
+31.0,Male,Master's,Senior Financial Analyst,7.0,2553000.0
+43.0,Female,PhD,Senior Data Scientist,15.0,3753000.0
+28.0,Female,Bachelor's,Junior Sales Representative,0.0,1375000.0
+35.0,Female,Bachelor's,Junior Marketing Analyst,8.0,2138000.0
+41.0,Female,Master's,Senior Training Specialist,13.0,2858000.0
+25.0,Male,Bachelor's,Junior Product Manager,1.0,1396000.0
+39.0,Female,Bachelor's,Senior Marketing Coordinator,9.0,2945000.0
+40.0,Male,Bachelor's,Senior Product Manager,13.0,3731000.0
+32.0,Female,Bachelor's,Junior Marketing Manager,4.0,1767000.0
+48.0,Female,Master's,Director of Marketing,21.0,4538000.0
+45.0,Male,PhD,Senior Researcher,17.0,3993000.0
+41.0,Female,Bachelor's,Sales Manager,17.0,2771000.0
+22.0,Female,Bachelor's,Junior Marketing Analyst,0.0,1418000.0
+48.0,Male,Bachelor's,Senior Sales Manager,22.0,3687000.0
+26.0,Male,Bachelor's,Junior Accountant,2.0,1418000.0
+34.0,Male,Bachelor's,Senior Quality Assurance Analyst,9.0,2727000.0
+25.0,Female,Master's,Junior UX Designer,0.0,1462000.0
+47.0,Male,Master's,Director of Marketing,19.0,4255000.0
+48.0,Male,PhD,Director of Operations,21.0,4407000.0
+27.0,Male,Bachelor's,Junior Accountant,2.0,1375000.0
+48.0,Female,Master's,Senior Financial Analyst,17.0,3491000.0
+31.0,Male,Master's,Senior Financial Analyst,6.0,2618000.0
+48.0,Male,Master's,Director of Marketing,22.0,4647000.0
+23.0,Male,Bachelor's,Junior Customer Support Specialist,0.0,1265000.0
+38.0,Female,Bachelor's,Recruiter,10.0,2029000.0
+30.0,Female,Bachelor's,Junior Marketing Coordinator,3.0,1440000.0
+25.0,Male,Bachelor's,Junior Developer,1.0,1527000.0
+26.0,Male,Bachelor's,Junior Customer Support Specialist,1.0,1244000.0
+46.0,Male,Master's,Senior Software Developer,17.0,3796000.0
+32.0,Female,Bachelor's,Junior Social Media Specialist,4.0,1571000.0
+36.0,Male,Bachelor's,Senior Operations Manager,8.0,2553000.0
+32.0,Female,Bachelor's,Junior Financial Analyst,4.0,1658000.0
+26.0,Male,Bachelor's,Sales Representative,1.0,1244000.0
+30.0,Female,Bachelor's,Customer Service Representative,4.0,1527000.0
+34.0,Male,Master's,Product Manager,6.0,2727000.0
+43.0,Male,Bachelor's,Senior Software Engineer,11.0,3098000.0
+42.0,Female,PhD,Senior Data Scientist,16.0,3818000.0
+35.0,Male,Bachelor's,Senior Operations Analyst,8.0,2400000.0
+30.0,Female,Bachelor's,Content Marketing Manager,3.0,1745000.0
+29.0,Female,Bachelor's,Junior Marketing Manager,4.0,1658000.0
+43.0,Female,PhD,Senior Data Scientist,14.0,3622000.0
+36.0,Male,Master's,Product Manager,8.0,2902000.0
+25.0,Female,Bachelor's,Customer Success Rep,1.0,1375000.0
+38.0,Female,Bachelor's,Administrative Assistant,9.0,1767000.0
+24.0,Male,Bachelor's,Junior Software Developer,0.0,1222000.0
+50.0,Male,PhD,Director of Operations,21.0,4538000.0
+38.0,Female,Bachelor's,Recruiter,9.0,1876000.0
+26.0,Female,Master's,Junior Marketing Specialist,2.5,1549000.0
+34.0,Female,Master's,Senior Financial Analyst,6.0,2553000.0
+24.0,Female,Bachelor's,Junior Marketing Analyst,1.5,1265000.0
+26.0,Female,Master's,Junior Research Scientist,0.5,1658000.0
+46.0,Male,Master's,Director of Operations,17.0,3927000.0
+48.0,Male,Master's,Director of Business Development,19.0,4735000.0
+43.0,Male,PhD,Chief Data Officer,16.0,5302000.0
+42.0,Female,Bachelor's,Sales Manager,17.0,2749000.0
+21.0,Female,Bachelor's,Junior Business Development Associate,0.0,1309000.0
+28.0,Male,Bachelor's,Marketing Analyst,3.0,1549000.0
+36.0,Male,PhD,Principal Scientist,12.0,3404000.0
+33.0,Female,Bachelor's,Junior Marketing Manager,6.0,2160000.0
+38.0,Female,Bachelor's,Marketing Specialist,9.0,1811000.0
+45.0,Male,PhD,Senior Data Scientist,16.0,3556000.0
+48.0,Female,Master's,Senior HR Manager,19.0,3753000.0
+26.0,Female,Master's,Junior Data Scientist,1.5,1527000.0
+46.0,Male,Master's,Director of Operations,17.0,3905000.0
+33.0,Female,Bachelor's,Junior Operations Analyst,5.0,1636000.0
+25.0,Female,Master's,Junior Marketing Specialist,0.5,1353000.0
+39.0,Female,Bachelor's,Senior Project Manager,12.0,3382000.0
+48.0,Male,Master's,Director of Operations,19.0,4560000.0
+22.0,Male,Bachelor's,Junior Sales Representative,1.0,1309000.0
+21.0,Female,Bachelor's,Junior Marketing Analyst,0.5,1418000.0
+36.0,Female,Bachelor's,Senior Marketing Manager,7.0,2596000.0
+23.0,Male,Bachelor's,Junior Accountant,0.0,1265000.0
+43.0,Male,Bachelor's,Senior Operations Manager,13.0,3076000.0
+38.0,Female,Bachelor's,Senior Business Analyst,10.0,2967000.0
+33.0,Female,Bachelor's,Junior Operations Manager,5.0,2073000.0
+48.0,Male,Master's,Director of Marketing,19.0,4255000.0
+25.0,Male,Bachelor's,Sales Representative,1.0,1287000.0
+43.0,Male,PhD,Senior Engineer,17.0,3600000.0
+33.0,Male,Bachelor's,Junior Product Manager,5.0,1876000.0
+42.0,Female,PhD,Senior Data Scientist,17.0,4189000.0
+25.0,Male,Bachelor's,Junior Account Manager,0.0,1418000.0
+50.0,Female,Master's,Director of Operations,21.0,4429000.0
+41.0,Male,Bachelor's,Senior Operations Manager,11.0,2989000.0
+43.0,Female,PhD,Senior Business Analyst,14.0,3840000.0
+38.0,Male,Master's,Senior IT Consultant,10.0,3098000.0
+38.0,Male,Bachelor's,Senior Business Development Manager,11.0,3316000.0
+26.0,Male,Bachelor's,Junior Accountant,1.0,1396000.0
+50.0,Female,Master's,Director of Finance,19.0,4298000.0
+42.0,Female,Master's,Senior Product Marketing Manager,12.0,2989000.0
+37.0,Female,Master's,Senior Marketing Analyst,9.0,2618000.0
+30.0,Female,Bachelor's,Junior Marketing Manager,5.0,1745000.0
+36.0,Male,Bachelor's,Senior Marketing Specialist,8.0,2618000.0
+50.0,Female,Bachelor's,Supply Chain Analyst,22.0,3382000.0
+24.0,Male,Bachelor's,Junior Software Developer,0.0,1244000.0
+21.0,Male,Bachelor's,Junior Business Analyst,0.5,1353000.0
+42.0,Female,PhD,Senior Marketing Manager,14.0,3644000.0
+49.0,Female,Master's,Senior HR Manager,20.0,3905000.0
+44.0,Female,PhD,Senior HR Manager,18.0,4036000.0
+26.0,Male,Bachelor's,Junior Customer Support Specialist,2.0,1309000.0
+49.0,Male,PhD,Director of Operations,22.0,4800000.0
+32.0,Male,Bachelor's,Junior Project Manager,5.0,1855000.0
+42.0,Female,PhD,Senior Marketing Manager,18.0,3600000.0
+30.0,Female,Bachelor's,Junior Social Media Manager,4.0,1484000.0
+36.0,Male,Bachelor's,Sales Manager,9.0,2618000.0
+24.0,Male,Bachelor's,Technical Writer,0.0,1549000.0
+27.0,Female,Master's,Junior Research Scientist,2.5,1680000.0
+46.0,Male,PhD,Senior Researcher,18.0,3775000.0
+38.0,Female,Bachelor's,Senior Project Manager,11.0,2989000.0
+21.0,Female,Bachelor's,Junior HR Coordinator,0.5,1418000.0
+42.0,Male,Bachelor's,Senior Product Manager,14.0,4211000.0
+25.0,Female,Master's,Junior Data Scientist,0.5,1593000.0
+35.0,Female,Master's,Senior Financial Advisor,8.0,3011000.0
+28.0,Female,Bachelor's,Copywriter,3.0,1484000.0
+22.0,Female,Bachelor's,Junior Project Manager,0.5,1418000.0
+42.0,Female,Master's,Senior Human Resources Manager,13.0,3273000.0
+46.0,Male,Master's,Director of Marketing,17.0,3905000.0
+47.0,Male,Master's,Director of Operations,19.0,4255000.0
+29.0,Female,Bachelor's,Junior Marketing Specialist,2.0,1418000.0
+31.0,Female,Bachelor's,Junior Copywriter,4.0,1615000.0
+43.0,Female,PhD,Senior Consultant,16.0,3818000.0
+26.0,Male,Bachelor's,Junior Account Manager,2.0,1527000.0
+29.0,Male,Master's,Software Developer,3.0,2182000.0
+26.0,Male,Bachelor's,Junior Accountant,2.0,1287000.0
+47.0,Male,Master's,Director of Marketing,19.0,4255000.0
+45.0,Male,Master's,Director of Operations,19.0,4124000.0
+44.0,Male,PhD,Senior Data Scientist,16.0,4036000.0
+23.0,Male,Bachelor's,Junior Software Developer,0.0,1244000.0
+26.0,Female,Master's,Junior Research Scientist,1.5,1680000.0
+22.0,Male,Bachelor's,Junior Operations Analyst,0.0,1265000.0
+48.0,Female,Master's,Human Resources Director,19.0,4407000.0
+28.0,Male,Bachelor's,Junior Business Analyst,3.0,1440000.0
+28.0,Male,Bachelor's,Customer Success Manager,2.0,1418000.0
+47.0,Male,PhD,Senior Research Scientist,21.0,3862000.0
+44.0,Male,PhD,Chief Data Officer,16.0,5345000.0
+27.0,Male,Bachelor's,Junior Business Development Associate,2.5,1353000.0
+27.0,Male,Bachelor's,Junior Customer Support Specialist,3.0,1287000.0
+28.0,Male,Bachelor's,Junior Web Designer,2.0,1462000.0
+43.0,Female,PhD,Senior Product Designer,18.0,3425000.0
+22.0,Male,Bachelor's,Junior Account Manager,0.5,1462000.0
+22.0,Female,Bachelor's,Junior Business Development Associate,1.0,1309000.0
+45.0,Male,Master's,Director of Sales,19.0,4364000.0
+28.0,Female,Bachelor's,Junior Project Manager,0.0,1331000.0
+35.0,Male,Bachelor's,Senior Operations Analyst,7.0,2400000.0
+34.0,Male,Master's,Senior Software Engineer,9.0,2836000.0
+35.0,Male,PhD,Principal Scientist,10.0,2902000.0
+32.0,Male,Bachelor's,Junior Product Manager,3.0,2029000.0
+34.0,Male,Master's,Product Manager,5.0,2815000.0
+26.0,Female,Bachelor's,Marketing Coordinator,1.0,1527000.0
+36.0,Male,Master's,Senior Software Developer,10.0,2902000.0
+43.0,Male,Bachelor's,Senior Software Engineer,11.0,3273000.0
+44.0,Female,PhD,Senior UX Designer,15.0,3709000.0
+22.0,Male,Bachelor's,Junior Business Development Associate,0.5,1331000.0
+48.0,Male,Master's,Director of Marketing,20.0,4451000.0
+46.0,Female,PhD,Senior Product Designer,16.0,3709000.0
+29.0,Female,Bachelor's,Copywriter,2.0,1418000.0
+24.0,Female,Bachelor's,Marketing Coordinator,0.0,1484000.0
+48.0,Female,Master's,Director of Marketing,20.0,4189000.0
+35.0,Female,Bachelor's,Senior Marketing Analyst,8.0,2400000.0
+29.0,Female,Bachelor's,Junior Recruiter,4.0,1615000.0
+24.0,Male,Bachelor's,Junior Accountant,0.0,1244000.0
+48.0,Female,Master's,Director of Operations,19.0,3993000.0
+34.0,Male,Bachelor's,Senior Business Development Manager,6.0,2553000.0
+46.0,Male,Master's,Senior Software Developer,17.0,3687000.0
+22.0,Female,Bachelor's,Junior Business Development Associate,0.0,1265000.0
+31.0,Male,Bachelor's,Junior Accountant,3.0,1636000.0
+25.0,Male,Bachelor's,Junior Software Developer,0.0,1244000.0
+49.0,Female,Master's,Senior HR Manager,18.0,3491000.0
+49.0,Female,Master's,Director of Finance,20.0,4124000.0
+28.0,Male,Bachelor's,Junior Business Operations Analyst,1.5,1287000.0
+43.0,Female,PhD,Senior Data Engineer,14.0,4167000.0
+41.0,Female,Master's,Senior Graphic Designer,14.0,2880000.0
+36.0,Female,Bachelor's,Sales Associate,7.0,1855000.0
+39.0,Female,Bachelor's,Senior Business Analyst,12.0,3185000.0
+45.0,Male,PhD,Senior Data Analyst,16.0,3665000.0
+35.0,Female,Bachelor's,Senior Marketing Analyst,8.0,2400000.0
+21.0,Male,Bachelor's,Junior Business Development Associate,0.5,1287000.0
+44.0,Male,Bachelor's,Senior Software Engineer,13.0,3382000.0
+36.0,Male,Bachelor's,Senior Product Manager,8.0,2618000.0
+41.0,Female,Master's,Senior Marketing Manager,12.0,2858000.0
+26.0,Male,Bachelor's,Junior Product Manager,2.0,1418000.0
+37.0,Male,Bachelor's,Sales Manager,11.0,2727000.0
+46.0,Male,Master's,Director of Engineering,19.0,4364000.0
+29.0,Male,Master's,Data Scientist,3.0,2182000.0
+22.0,Male,Bachelor's,Junior Business Analyst,0.0,1396000.0
+27.0,Male,Bachelor's,Customer Success Manager,2.0,1396000.0
+21.0,Male,Bachelor's,Junior Business Analyst,0.0,1353000.0
+42.0,Female,Master's,Creative Director,14.0,3316000.0
+46.0,Male,Master's,Director of Business Development,18.0,3927000.0
+34.0,Male,Bachelor's,Junior Business Analyst,4.0,1855000.0
+36.0,Female,Bachelor's,Senior Marketing Analyst,9.0,2313000.0
+41.0,Female,Bachelor's,Event Coordinator,14.0,1964000.0
+24.0,Female,Master's,Junior UX Designer,0.0,1484000.0
+50.0,Male,Bachelor's,Sales Executive,22.0,4276000.0
+36.0,Female,Bachelor's,Senior Marketing Analyst,10.0,2575000.0
+44.0,Male,PhD,Research Director,14.0,4342000.0
+31.0,Female,Bachelor's,Junior Business Development Associate,3.0,1636000.0
+47.0,Male,Master's,VP of Operations,19.0,4473000.0
+46.0,Female,PhD,Senior UX Designer,16.0,4211000.0
+46.0,Male,PhD,Senior Research Scientist,22.0,4145000.0
+30.0,Male,Bachelor's,Junior Financial Analyst,1.0,1440000.0
+21.0,Male,Bachelor's,Junior Product Manager,0.5,1353000.0
+33.0,Female,Bachelor's,Junior Operations Analyst,5.0,2073000.0
+49.0,Male,Master's,Director of Marketing,21.0,4473000.0
+23.0,Male,Bachelor's,Junior Developer,0.5,1396000.0
+22.0,Female,Bachelor's,Junior HR Coordinator,0.0,1309000.0
+27.0,Male,Bachelor's,Junior Business Development Associate,0.0,1265000.0
+35.0,Female,Bachelor's,HR Generalist,7.0,1855000.0
+37.0,Female,Bachelor's,Senior Product Manager,8.0,2967000.0
+38.0,Male,PhD,Senior Scientist,10.0,2945000.0
+29.0,Male,Bachelor's,Junior Business Analyst,1.5,1418000.0
+38.0,Female,Bachelor's,Administrative Assistant,10.0,1767000.0
+22.0,Female,Bachelor's,Junior HR Coordinator,0.0,1353000.0
+23.0,Female,Bachelor's,Junior Marketing Analyst,0.5,1287000.0
+24.0,Male,Bachelor's,Junior Product Manager,0.0,1375000.0
+49.0,Male,Bachelor's,CEO,24.0,6000000.0
+39.0,Male,Bachelor's,Customer Service Manager,13.0,2356000.0
+31.0,Female,Bachelor's,Event Coordinator,5.0,1527000.0
+23.0,Male,Bachelor's,Junior Account Manager,0.0,1396000.0
+44.0,Male,Bachelor's,Senior Project Manager,17.0,3644000.0
+31.0,Female,Bachelor's,Junior Operations Coordinator,2.0,1440000.0
+44.0,Male,Bachelor's,Senior Software Engineer,12.0,3273000.0
+29.0,Male,Bachelor's,Junior Business Operations Analyst,1.5,1309000.0
+35.0,Male,Bachelor's,Senior Operations Analyst,8.0,2378000.0
+41.0,Female,Bachelor's,Senior Project Manager,12.0,3229000.0
+35.0,Male,Bachelor's,Senior Business Development Manager,7.0,2509000.0
+34.0,Male,Bachelor's,Junior Business Analyst,5.0,1898000.0
+21.0,Male,Bachelor's,Junior Business Analyst,0.0,1396000.0
+30.0,Male,Bachelor's,Marketing Analyst,2.0,1855000.0
+31.0,Female,Bachelor's,Junior Marketing Coordinator,3.0,1636000.0
+46.0,Female,Master's,Director of Marketing,18.0,5127000.0
+35.0,Female,Bachelor's,Senior Marketing Analyst,8.0,2509000.0
+29.0,Male,Bachelor's,Junior Business Development Associate,2.0,1462000.0
+40.0,Female,Bachelor's,Senior Marketing Manager,10.0,2749000.0
+46.0,Male,Master's,VP of Operations,18.0,4102000.0
+23.0,Male,Bachelor's,Junior Accountant,0.0,1287000.0
+38.0,Female,Bachelor's,Senior Product Manager,11.0,3295000.0
+32.0,Male,Bachelor's,Account Manager,4.0,2269000.0
+45.0,Male,Master's,Senior Project Manager,20.0,3295000.0
+25.0,Male,Bachelor's,Junior Account Manager,1.0,1505000.0
+47.0,Female,Master's,Human Resources Director,18.0,4124000.0
+29.0,Female,Bachelor's,Junior Marketing Coordinator,0.0,1265000.0
+47.0,Male,PhD,Director of Engineering,21.0,4735000.0
+46.0,Male,Master's,Director of Operations,19.0,4342000.0
+32.0,Female,Master's,Senior Financial Analyst,6.0,2771000.0
+47.0,Male,PhD,Senior Data Scientist,20.0,4385000.0
+27.0,Female,Bachelor's,Social Media Specialist,2.0,1549000.0
+37.0,Female,Master's,Senior Marketing Analyst,10.0,2553000.0
+33.0,Male,Bachelor's,Senior Product Development Manager,7.0,2727000.0
+36.0,Male,Bachelor's,Senior Business Development Manager,10.0,3164000.0
+30.0,Female,Bachelor's,Junior Financial Analyst,1.0,1527000.0
+45.0,Female,Master's,Senior Marketing Manager,15.0,4233000.0
+40.0,Female,Bachelor's,Senior Sales Representative,13.0,2422000.0
+24.0,Male,Bachelor's,Junior Developer,1.5,1484000.0
+40.0,Female,Bachelor's,Recruiter,11.0,2116000.0
+45.0,Male,PhD,Research Director,16.0,4691000.0
+36.0,Male,PhD,Principal Scientist,11.0,3164000.0
+46.0,Male,PhD,Senior Research Scientist,21.0,4080000.0
+30.0,Female,Bachelor's,Junior HR Generalist,3.0,1527000.0
+22.0,Female,Bachelor's,Junior Marketing Coordinator,1.0,1396000.0
+29.0,Female,Bachelor's,Content Marketing Manager,1.0,1680000.0
+21.0,Male,Bachelor's,Junior Software Engineer,0.0,1353000.0
+21.0,Female,Bachelor's,Junior Marketing Analyst,0.5,1353000.0
+21.0,Female,Bachelor's,Junior Sales Representative,0.0,1353000.0
+41.0,Female,PhD,Senior Marketing Director,17.0,4036000.0
+47.0,Male,Master's,Director of Marketing,21.0,4211000.0
+40.0,Female,Bachelor's,Senior Marketing Manager,12.0,3382000.0
+34.0,Male,Bachelor's,Senior Operations Analyst,5.0,2225000.0
+42.0,Male,Bachelor's,Senior Project Manager,14.0,3142000.0
+35.0,Female,Bachelor's,Senior Marketing Analyst,7.0,2269000.0
+25.0,Male,Bachelor's,Junior Customer Support Specialist,2.0,1244000.0
+25.0,Male,Bachelor's,Junior Accountant,1.0,1353000.0
+21.0,Female,Bachelor's,Junior Marketing Coordinator,0.0,1396000.0
+42.0,Male,Master's,Director of Marketing,18.0,4276000.0
+32.0,Male,Bachelor's,Senior Product Development Manager,5.0,2313000.0
+46.0,Male,Master's,Director of Business Development,19.0,4211000.0
+38.0,Female,Bachelor's,Senior Operations Coordinator,9.0,3164000.0
+40.0,Female,Master's,Senior Project Coordinator,13.0,2204000.0
+43.0,Male,Master's,Director of Operations,19.0,4255000.0
+40.0,Female,Bachelor's,Senior Project Manager,14.0,3273000.0
+21.0,Male,Bachelor's,Junior Financial Analyst,0.5,1331000.0
+23.0,Male,Bachelor's,Junior Customer Support Specialist,0.0,1200000.0
+24.0,Male,Bachelor's,Customer Service Rep,0.0,1353000.0
+41.0,Female,Master's,Senior Human Resources Manager,11.0,3578000.0
+26.0,Male,Bachelor's,Sales Representative,2.0,1222000.0
+26.0,Female,Master's,Junior Research Scientist,1.5,1636000.0
+29.0,Female,Bachelor's,Junior HR Generalist,3.0,1527000.0
+34.0,Male,Bachelor's,Junior Financial Analyst,4.0,1811000.0
+21.0,Female,Bachelor's,Junior Operations Coordinator,0.5,1396000.0
+24.0,Male,Bachelor's,Junior Account Manager,0.0,1484000.0
+36.0,Female,Bachelor's,Senior Marketing Specialist,9.0,2444000.0
+49.0,Female,Master's,Director of Operations,22.0,4407000.0
+22.0,Female,Bachelor's,Junior Business Development Associate,0.5,1331000.0
+33.0,Female,Bachelor's,Junior Account Manager,6.0,1833000.0
+32.0,Male,Bachelor's,Sales Manager,5.0,2335000.0
+33.0,Male,Bachelor's,Senior Operations Coordinator,6.0,2422000.0
+29.0,Female,Bachelor's,Junior Sales Representative,1.0,1375000.0
+47.0,Male,PhD,Senior Manager,20.0,4255000.0
+38.0,Female,Bachelor's,Senior Business Analyst,9.0,3055000.0
+28.0,Female,Bachelor's,Social Media Specialist,4.0,1593000.0
+31.0,Female,Bachelor's,Junior Financial Analyst,4.0,1593000.0
+24.0,Female,Bachelor's,Data Entry Clerk,0.0,1309000.0
+30.0,Female,Bachelor's,Marketing Coordinator,4.0,1702000.0
+45.0,Female,Master's,Senior Marketing Manager,16.0,4036000.0
+40.0,Female,Bachelor's,Senior Account Executive,13.0,2575000.0
+39.0,Female,Bachelor's,Senior Accountant,10.0,2204000.0
+40.0,Female,Bachelor's,HR Manager,12.0,2291000.0
+46.0,Male,PhD,Senior Researcher,18.0,3818000.0
+48.0,Female,Master's,Director of Marketing,19.0,4167000.0
+28.0,Male,Bachelor's,Junior Business Analyst,2.0,1418000.0
+35.0,Female,Bachelor's,Senior Marketing Analyst,8.0,2400000.0
+39.0,Female,Bachelor's,Senior Account Executive,13.0,2487000.0
+49.0,Female,Master's,Director of Marketing,22.0,4756000.0
+27.0,Male,Bachelor's,Junior Business Development Associate,1.5,1309000.0
+47.0,Male,PhD,Senior Research Scientist,22.0,4036000.0
+36.0,Female,Bachelor's,Senior Marketing Manager,8.0,2618000.0
+33.0,Female,Bachelor's,Junior Financial Analyst,6.0,1571000.0
+27.0,Male,Bachelor's,Junior Customer Support Specialist,2.0,1265000.0
+36.0,Female,Bachelor's,Senior Marketing Specialist,8.0,2444000.0
+27.0,Male,Bachelor's,Junior Business Development Associate,0.0,1353000.0
+34.0,Male,Master's,Product Designer,8.0,2487000.0
+44.0,Male,Bachelor's,Senior Sales Manager,15.0,3164000.0
+48.0,Male,PhD,Senior Research Scientist,22.0,3971000.0
+28.0,Female,Master's,Junior UX Designer,2.5,1549000.0
+50.0,Female,Bachelor's,Operations Manager,22.0,3644000.0
+42.0,Female,PhD,Senior Marketing Director,18.0,4233000.0
+49.0,Male,Bachelor's,Sales Executive,22.0,4124000.0
+37.0,Female,Master's,Senior Marketing Analyst,10.0,2727000.0
+44.0,Female,PhD,Senior Product Designer,15.0,3818000.0
+29.0,Female,Master's,Data Analyst,3.0,1876000.0
+47.0,Male,Master's,Director of Business Development,19.0,4255000.0
+45.0,Female,PhD,Senior Data Scientist,16.0,4211000.0
+33.0,Male,Master's,Business Development Manager,8.0,2553000.0
+36.0,Male,Bachelor's,IT Support Specialist,8.0,1855000.0
+22.0,Male,Bachelor's,Junior Account Manager,1.0,1462000.0
+41.0,Male,Bachelor's,Senior Financial Analyst,14.0,3513000.0
+39.0,Female,Bachelor's,Training Specialist,12.0,1964000.0
+37.0,Male,Bachelor's,Project Manager,11.0,2618000.0
+50.0,Female,Bachelor's,Operations Manager,23.0,4058000.0
+41.0,Female,Master's,Senior Graphic Designer,15.0,2945000.0
+47.0,Male,Master's,VP of Finance,19.0,4909000.0
+28.0,Male,Bachelor's,Junior Marketing Coordinator,0.0,1331000.0
+21.0,Male,Bachelor's,Junior Product Manager,0.5,1375000.0
+25.0,Male,Bachelor's,Junior Account Manager,0.0,1462000.0
+39.0,Male,Bachelor's,Senior Marketing Specialist,9.0,2989000.0
+23.0,Female,Master's,Junior Data Scientist,0.0,1418000.0
+34.0,Female,Bachelor's,Junior Marketing Analyst,6.0,2073000.0
+41.0,Female,Master's,Senior Human Resources Manager,14.0,3360000.0
+25.0,Male,Bachelor's,Technical Writer,1.0,1505000.0
+24.0,Male,Bachelor's,Help Desk Analyst,0.0,1287000.0
+21.0,Female,Bachelor's,Junior Marketing Specialist,0.5,1375000.0
+26.0,Male,Bachelor's,Junior Account Manager,2.0,1549000.0
+22.0,Female,Bachelor's,Junior Sales Representative,0.5,1396000.0
+23.0,Female,Master's,Junior Research Scientist,0.0,1549000.0
+45.0,Female,PhD,Senior Data Engineer,16.0,4189000.0
+39.0,Male,Bachelor's,Senior Financial Analyst,10.0,3229000.0
+26.0,Male,Bachelor's,Help Desk Analyst,2.0,1396000.0
+35.0,Male,Bachelor's,Senior Operations Manager,9.0,2836000.0
+41.0,Male,Master's,Project Engineer,12.0,2924000.0
+43.0,Female,Master's,Senior Product Marketing Manager,14.0,3164000.0
+26.0,Female,Master's,Junior UX Designer,0.5,1484000.0
+31.0,Female,Bachelor's,Accountant,4.0,1745000.0
+25.0,Female,Master's,Junior Research Scientist,0.0,1505000.0
+41.0,Female,Bachelor's,Senior Project Coordinator,11.0,2618000.0
+39.0,Male,PhD,Senior Scientist,12.0,3273000.0
+47.0,Male,Master's,Director of Operations,19.0,4255000.0
+24.0,Female,Master's,UX Researcher,0.0,1920000.0
+49.0,Male,Master's,Operations Director,20.0,4735000.0
+27.0,Female,Master's,UX Researcher,3.0,2095000.0
+49.0,Female,PhD,Director of Operations,22.0,4320000.0
+48.0,Male,Master's,Director of Marketing,22.0,4669000.0
+32.0,Male,Bachelor's,Junior Sales Representative,3.0,1440000.0
+21.0,Female,Bachelor's,Junior Marketing Analyst,0.0,1331000.0
+43.0,Male,Bachelor's,Senior Software Engineer,13.0,3316000.0
+42.0,Male,Master's,Project Engineer,15.0,3076000.0
+26.0,Female,Bachelor's,Customer Success Rep,2.0,1440000.0
+32.0,Male,Master's,Senior Business Analyst,5.0,2400000.0
+45.0,Male,PhD,Senior Data Scientist,18.0,3927000.0
+40.0,Female,Bachelor's,Senior Marketing Coordinator,11.0,3033000.0
+44.0,Female,PhD,Senior Business Analyst,15.0,3818000.0
+37.0,Male,Bachelor's,IT Support Specialist,9.0,1964000.0
+48.0,Male,PhD,Research Scientist,24.0,4211000.0
+29.0,Female,Bachelor's,Graphic Designer,3.0,1636000.0
+23.0,Female,Bachelor's,Customer Success Rep,0.0,1396000.0
+32.0,Female,Master's,Senior Financial Analyst,6.0,2575000.0
+44.0,Male,PhD,Senior Engineer,19.0,3818000.0
+33.0,Female,Bachelor's,Marketing Coordinator,5.0,1724000.0
+32.0,Female,Bachelor's,Junior Operations Analyst,4.0,2138000.0
+45.0,Male,Bachelor's,Senior Software Engineer,14.0,3425000.0
+33.0,Male,Master's,Senior Operations Manager,7.0,3011000.0
+24.0,Female,Master's,Junior Data Scientist,0.0,1484000.0
+46.0,Male,PhD,Senior Data Analyst,19.0,3818000.0
+46.0,Male,Master's,Director of Operations,21.0,4582000.0
+48.0,Male,Master's,Director of Marketing,19.0,4276000.0
+40.0,Female,Bachelor's,Recruiter,12.0,2204000.0
+26.0,Female,Bachelor's,Customer Success Rep,2.0,1505000.0
+22.0,Female,Bachelor's,Junior Marketing Specialist,1.0,1353000.0
+31.0,Female,Bachelor's,Social Media Manager,6.0,1855000.0
+44.0,Male,Bachelor's,Senior Sales Manager,16.0,3382000.0
+39.0,Female,Bachelor's,Senior Project Manager,9.0,3316000.0
+21.0,Female,Bachelor's,Junior Designer,0.0,1353000.0
+43.0,Male,Bachelor's,Operations Manager,16.0,3185000.0
+33.0,Female,Bachelor's,Junior Marketing Manager,5.0,2029000.0
+29.0,Male,Bachelor's,Junior Business Development Associate,4.0,1505000.0
+22.0,Female,Bachelor's,Junior Marketing Analyst,0.0,1353000.0
+45.0,Male,Bachelor's,IT Manager,19.0,3251000.0
+32.0,Female,Bachelor's,Customer Service Representative,7.0,1615000.0
+46.0,Male,Master's,Director of Operations,19.0,4625000.0
+22.0,Male,Bachelor's,Junior Business Development Associate,0.5,1287000.0
+33.0,Male,Bachelor's,Junior Operations Manager,4.0,1855000.0
+29.0,Female,Bachelor's,Graphic Designer,3.0,1549000.0
+43.0,Male,PhD,Chief Data Officer,16.0,5345000.0
+47.0,Male,Master's,Director of Product Management,19.0,4015000.0
+34.0,Male,Bachelor's,Senior Business Analyst,8.0,2509000.0
+22.0,Male,Bachelor's,Junior Sales Representative,0.0,1287000.0
+42.0,Male,Master's,Strategy Consultant,13.0,3316000.0
+37.0,Male,PhD,Principal Scientist,12.0,3338000.0
+34.0,Female,Bachelor's,Junior Operations Analyst,5.0,1593000.0
+24.0,Male,Bachelor's,Junior Business Development Associate,0.0,1265000.0
+26.0,Female,Master's,Junior Marketing Specialist,1.5,1440000.0
+45.0,Male,Bachelor's,Sales Operations Manager,17.0,2858000.0
+34.0,Female,Master's,Senior Financial Advisor,6.0,2727000.0
+44.0,Male,PhD,Research Director,16.0,4953000.0
+36.0,Male,Bachelor's,Senior Business Development Manager,9.0,2858000.0
+28.0,Female,Bachelor's,Junior Business Development Associate,1.5,1331000.0
+46.0,Male,PhD,Senior Data Scientist,18.0,4233000.0
+47.0,Male,Master's,VP of Operations,20.0,4953000.0
+32.0,Male,Bachelor's,Software Engineer,5.0,2509000.0
+37.0,Female,Bachelor's,Senior Financial Analyst,9.0,2727000.0
+50.0,Female,Master's,Director of Human Resources,21.0,4778000.0
+37.0,Female,Bachelor's,Senior Financial Manager,10.0,3164000.0
+41.0,Female,Master's,Data Analyst,13.0,2313000.0
+29.0,Female,Bachelor's,Content Marketing Manager,2.0,1658000.0
+34.0,Female,Master's,Senior Financial Advisor,7.0,2705000.0
+40.0,Female,Bachelor's,HR Manager,11.0,2116000.0
+26.0,Female,Master's,UX Researcher,0.0,1876000.0
+31.0,Female,Bachelor's,Junior Marketing Coordinator,3.0,1462000.0
+32.0,Male,Master's,Senior Financial Analyst,7.0,2771000.0
+37.0,Male,PhD,Senior Scientist,9.0,3076000.0
+33.0,Male,Bachelor's,Junior Financial Analyst,4.0,1855000.0
+36.0,Male,Bachelor's,Senior Operations Manager,9.0,2727000.0
+24.0,Female,Master's,UX Researcher,0.0,1702000.0
+47.0,Male,PhD,Senior Data Scientist,21.0,4473000.0
+39.0,Female,Bachelor's,Administrative Assistant,9.0,1658000.0
+25.0,Male,Bachelor's,Help Desk Analyst,0.0,1309000.0
+48.0,Male,PhD,Research Scientist,22.0,3993000.0
+38.0,Female,Bachelor's,Senior Product Manager,10.0,3142000.0
+47.0,Male,Master's,Director of Marketing,19.0,4124000.0
+31.0,Male,Bachelor's,Sales Manager,5.0,2182000.0
+31.0,Female,Bachelor's,Content Marketing Manager,4.0,1811000.0
+44.0,Male,PhD,Senior Manager,15.0,3775000.0
+38.0,Female,Bachelor's,Senior Product Manager,11.0,3316000.0
+49.0,Female,Master's,Senior Financial Analyst,19.0,4167000.0
+49.0,Male,Master's,Director of Marketing,23.0,4756000.0
+27.0,Male,Bachelor's,Junior Financial Analyst,1.0,1353000.0
+31.0,Female,Bachelor's,Junior Marketing Coordinator,4.0,1484000.0
+48.0,Female,Master's,Director of Marketing,20.0,4451000.0
+45.0,Male,Master's,Senior Project Manager,21.0,3644000.0
+29.0,Female,Bachelor's,Junior Marketing Analyst,2.0,1418000.0
+26.0,Male,Bachelor's,Junior Software Developer,1.0,1309000.0
+26.0,Female,Master's,Junior Data Scientist,0.5,1571000.0
+42.0,Female,Master's,Creative Director,14.0,3425000.0
+37.0,Male,Bachelor's,Senior Product Manager,9.0,2553000.0
+26.0,Male,Bachelor's,Junior Software Developer,2.0,1331000.0
+28.0,Female,Bachelor's,Junior Sales Representative,1.5,1331000.0
+46.0,Male,Master's,Director of Marketing,18.0,3840000.0
+22.0,Female,Bachelor's,Junior Operations Coordinator,0.0,1396000.0
+48.0,Male,Master's,VP of Operations,20.0,4625000.0
+41.0,Female,Bachelor's,Senior Project Coordinator,11.0,2596000.0
+28.0,Male,Bachelor's,Junior Web Designer,2.0,1484000.0
+21.0,Female,Bachelor's,Junior Operations Manager,0.5,1309000.0
+25.0,Female,Bachelor's,Data Entry Clerk,0.0,1309000.0
+30.0,Male,Bachelor's,Junior Project Manager,3.0,1833000.0
+47.0,Male,PhD,Principal Engineer,20.0,4233000.0
+33.0,Male,Bachelor's,Senior Product Development Manager,6.0,2662000.0
+36.0,Female,Bachelor's,Senior Marketing Analyst,9.0,2531000.0
+31.0,Female,Bachelor's,Junior Operations Coordinator,4.0,1418000.0
+32.0,Male,Bachelor's,Junior Product Manager,5.0,2029000.0
+49.0,Male,Bachelor's,CEO,24.0,5782000.0
+49.0,Female,Master's,Human Resources Director,21.0,4822000.0
+40.0,Female,Master's,Senior Training Specialist,12.0,2727000.0
+23.0,Male,Bachelor's,Help Desk Analyst,0.0,1331000.0
+36.0,Male,Bachelor's,Technical Recruiter,8.0,2073000.0
+30.0,Female,Bachelor's,Junior Designer,3.0,1375000.0
+38.0,Female,Bachelor's,Senior Accountant,10.0,2291000.0
+50.0,Male,Bachelor's,Sales Executive,21.0,4015000.0
+24.0,Female,Master's,Junior Data Scientist,0.0,1462000.0
+28.0,Female,Bachelor's,Junior Marketing Specialist,0.0,1331000.0
+49.0,Female,Master's,Human Resources Director,21.0,4582000.0
+27.0,Male,Bachelor's,Technical Support Specialist,0.0,1396000.0
+23.0,Female,Master's,UX Researcher,0.0,1833000.0
+35.0,Male,PhD,Principal Scientist,11.0,2880000.0
+32.0,Male,Bachelor's,Junior Financial Analyst,5.0,1658000.0
+33.0,Female,Master's,Marketing Manager,7.0,2509000.0
+22.0,Male,Bachelor's,Junior Software Developer,1.0,1331000.0
+23.0,Female,Master's,UX Researcher,0.0,1855000.0
+24.0,Female,Master's,Junior UX Designer,0.0,1549000.0
+42.0,Female,Master's,Data Analyst,15.0,2182000.0
+45.0,Female,PhD,Senior UX Designer,16.0,3731000.0
+40.0,Female,Bachelor's,Senior Account Manager,13.0,2902000.0
+45.0,Male,PhD,Senior Manager,14.0,3578000.0
+22.0,Female,Bachelor's,Junior Sales Representative,0.0,1396000.0
+27.0,Male,Bachelor's,Junior Operations Analyst,0.5,1287000.0
+42.0,Male,Master's,Project Engineer,14.0,3055000.0
+30.0,Male,Bachelor's,Junior Operations Analyst,3.0,1549000.0
+37.0,Female,Master's,Senior Marketing Analyst,10.0,2596000.0
+35.0,Male,Bachelor's,Senior Marketing Specialist,7.0,2553000.0
+31.0,Male,Bachelor's,Junior Project Manager,3.0,1789000.0
+38.0,Male,Master's,Senior IT Consultant,9.0,2945000.0
+23.0,Female,Master's,Junior Research Scientist,0.0,1527000.0
+40.0,Male,Bachelor's,Senior Financial Analyst,12.0,3382000.0
+35.0,Female,Bachelor's,Senior Marketing Specialist,6.0,2313000.0
+40.0,Male,Bachelor's,Senior Financial Analyst,13.0,3687000.0
+46.0,Male,Master's,Director of Marketing,18.0,4255000.0
+48.0,Female,Master's,Human Resources Director,20.0,4582000.0
+49.0,Male,PhD,Principal Engineer,22.0,4735000.0
+29.0,Male,Bachelor's,Junior Marketing Specialist,2.0,1527000.0
+23.0,Female,Master's,Junior Data Scientist,0.0,1484000.0
+50.0,Female,PhD,Director of Operations,22.0,4298000.0
+43.0,Male,Bachelor's,Senior Sales Manager,15.0,3338000.0
+28.0,Male,Bachelor's,Junior Financial Analyst,2.0,1418000.0
+50.0,Female,PhD,Director of Operations,22.0,4473000.0
+30.0,Female,Bachelor's,Junior HR Coordinator,1.0,1396000.0
+34.0,Male,Master's,Business Development Manager,8.0,2509000.0
+48.0,Female,Bachelor's,HR Manager,18.0,3600000.0
+46.0,Male,Master's,Director of Marketing,17.0,4102000.0
+44.0,Male,PhD,Chief Data Officer,17.0,5367000.0
+44.0,Male,Bachelor's,Supply Chain Manager,20.0,2989000.0
+36.0,Male,Bachelor's,Senior Accountant,8.0,2422000.0
+42.0,Male,Bachelor's,Senior Operations Manager,12.0,2945000.0
+44.0,Female,PhD,Senior UX Designer,15.0,3556000.0
+24.0,Female,Bachelor's,Data Entry Clerk,0.0,1287000.0
+27.0,Male,Bachelor's,Junior Business Analyst,2.0,1353000.0
+37.0,Male,PhD,Principal Scientist,13.0,3316000.0
+34.0,Male,Bachelor's,Business Analyst,8.0,2095000.0
+35.0,Female,Master's,Business Analyst,6.0,2553000.0
+43.0,Male,Master's,Project Engineer,16.0,3295000.0
+43.0,Female,PhD,Senior Data Scientist,15.0,3818000.0
+47.0,Male,Master's,Operations Director,18.0,4691000.0
+23.0,Male,Bachelor's,Junior Account Manager,0.0,1462000.0
+22.0,Male,Bachelor's,Junior Business Development Associate,0.0,1309000.0
+30.0,Female,Bachelor's,Junior Business Development Associate,3.5,1287000.0
+31.0,Male,Bachelor's,Sales Manager,5.0,2422000.0
+45.0,Male,PhD,Senior Data Scientist,18.0,4102000.0
+28.0,Male,Bachelor's,Customer Service Rep,4.0,1462000.0
+44.0,Male,Bachelor's,Operations Manager,17.0,3316000.0
+41.0,Female,Master's,Senior Human Resources Manager,11.0,3556000.0
+49.0,Male,PhD,Director of Operations,22.0,4582000.0
+21.0,Male,Bachelor's,Junior Software Developer,0.5,1265000.0
+43.0,Female,PhD,Senior Product Designer,18.0,3600000.0
+44.0,Female,PhD,Senior Business Analyst,15.0,3818000.0
+45.0,Male,PhD,Senior Data Engineer,17.0,3840000.0
+25.0,Female,Bachelor's,Junior Marketing Analyst,2.0,1331000.0
+47.0,Male,PhD,Research Scientist,22.0,4036000.0
+47.0,Male,PhD,Research Scientist,22.0,4015000.0
+33.0,Male,Bachelor's,Junior Product Manager,4.0,1855000.0
+40.0,Female,Master's,Senior Human Resources Specialist,13.0,3164000.0
+45.0,Male,PhD,Senior Data Engineer,15.0,3491000.0
+30.0,Female,Bachelor's,Digital Content Producer,4.0,1724000.0
+35.0,Female,Bachelor's,Recruiter,8.0,1702000.0
+29.0,Female,Bachelor's,Junior Marketing Coordinator,2.0,1462000.0
+44.0,Male,Master's,Director of Engineering,18.0,4342000.0
+27.0,Male,Bachelor's,Technical Support Specialist,1.0,1440000.0
+47.0,Male,Bachelor's,Senior Sales Manager,21.0,3731000.0
+37.0,Female,Master's,Senior HR Generalist,9.0,2618000.0
+42.0,Female,Master's,Creative Director,13.0,2989000.0
+33.0,Male,Bachelor's,Senior Quality Assurance Analyst,7.0,2749000.0
+28.0,Male,Bachelor's,Marketing Analyst,2.0,1898000.0
+22.0,Male,Bachelor's,Junior Marketing Coordinator,0.5,1353000.0
+22.0,Male,Bachelor's,Junior Software Engineer,0.0,1353000.0
+44.0,Female,PhD,Senior Data Scientist,16.0,4036000.0
+48.0,Female,Master's,Director of Human Capital,21.0,4669000.0
+34.0,Male,Bachelor's,Junior Financial Analyst,6.0,1942000.0
+42.0,Female,PhD,Senior Marketing Manager,13.0,3600000.0
+47.0,Male,Master's,VP of Operations,19.0,4691000.0
+33.0,Female,Bachelor's,Junior Operations Analyst,5.0,1593000.0
+21.0,Female,Bachelor's,Junior Project Manager,0.5,1287000.0
+33.0,Female,Bachelor's,Junior Operations Analyst,4.0,1964000.0
+39.0,Male,PhD,Senior Scientist,11.0,3033000.0
+49.0,Female,Master's,Director of Operations,19.0,3775000.0
+31.0,Female,Bachelor's,Junior HR Coordinator,3.0,1593000.0
+21.0,Male,Bachelor's,Junior Business Analyst,0.5,1375000.0
+30.0,Male,Bachelor's,Junior Operations Analyst,2.0,1680000.0
+22.0,Male,Bachelor's,Junior Developer,0.0,1331000.0
+46.0,Male,PhD,Senior Data Analyst,17.0,4036000.0
+33.0,Female,Master's,UX Designer,5.0,2204000.0
+40.0,Female,Bachelor's,Senior Project Coordinator,10.0,2640000.0
+31.0,Female,Bachelor's,Junior HR Coordinator,4.0,1636000.0
+40.0,Female,Bachelor's,Office Manager,15.0,1964000.0
+44.0,Male,Bachelor's,Senior Software Engineer,13.0,3382000.0
+50.0,Female,Master's,Director of Operations,22.0,4167000.0
+33.0,Male,Master's,Business Intelligence Analyst,7.0,2400000.0
+23.0,Male,Bachelor's,Sales Representative,0.0,1200000.0
+34.0,Female,Master's,Business Analyst,5.0,2291000.0
+33.0,Male,Bachelor's,Junior Financial Analyst,5.0,1876000.0
+37.0,Male,Bachelor's,Customer Service Manager,9.0,2138000.0
+41.0,Female,Bachelor's,Senior Marketing Manager,11.0,2793000.0
+30.0,Female,Bachelor's,Junior Business Development Associate,2.5,1375000.0
+34.0,Male,Bachelor's,Junior Marketing Specialist,5.0,2051000.0
+29.0,Male,Bachelor's,Junior Web Designer,4.0,1549000.0
+35.0,Female,Bachelor's,Senior Marketing Analyst,8.0,2400000.0
+48.0,Male,Master's,Director of Operations,22.0,4495000.0
+45.0,Male,Master's,Senior Project Manager,21.0,3404000.0
+42.0,Female,Bachelor's,Sales Manager,17.0,2727000.0
+38.0,Female,Master's,Senior Project Coordinator,11.0,2225000.0
+43.0,Male,Bachelor's,Senior Operations Manager,13.0,2880000.0
+41.0,Male,Master's,Project Engineer,13.0,2989000.0
+26.0,Female,Master's,Junior UX Designer,0.0,1549000.0
+49.0,Male,Master's,Operations Director,19.0,4713000.0
+35.0,Female,Bachelor's,Senior Financial Manager,7.0,2618000.0
+28.0,Female,Master's,Data Analyst,3.0,1964000.0
+46.0,Female,Master's,Senior HR Manager,15.0,3556000.0
+45.0,Male,Master's,Senior Software Developer,16.0,3600000.0
+45.0,Female,PhD,Senior Product Designer,15.0,3884000.0
+48.0,Male,Master's,Director of Product Management,22.0,4625000.0
+45.0,Male,PhD,Senior Manager,20.0,4538000.0
+28.0,Male,Bachelor's,Junior Business Analyst,2.0,1418000.0
+46.0,Female,Master's,Director of Marketing,19.0,4713000.0
+50.0,Female,PhD,Director of Operations,22.0,4473000.0
+38.0,Female,Bachelor's,Senior Marketing Coordinator,8.0,2880000.0
+22.0,Male,Bachelor's,Junior Developer,1.0,1418000.0
+45.0,Male,PhD,Senior Researcher,17.0,3622000.0
+30.0,Male,Bachelor's,Junior Business Analyst,3.0,1375000.0
+45.0,Male,Master's,Director of Engineering,19.0,4473000.0
+22.0,Male,Bachelor's,Junior Business Analyst,1.0,1331000.0
+37.0,Female,Bachelor's,Senior Product Manager,8.0,2880000.0
+35.0,Female,Bachelor's,Senior Marketing Analyst,8.0,2356000.0
+37.0,Female,Bachelor's,Senior Marketing Specialist,9.0,2378000.0
+28.0,Male,Bachelor's,Junior Business Analyst,0.5,1440000.0
+32.0,Male,Bachelor's,Junior Marketing Coordinator,3.0,1811000.0
+22.0,Female,Bachelor's,Junior Sales Representative,1.0,1396000.0
+35.0,Female,Master's,Senior Financial Advisor,8.0,2858000.0
+39.0,Male,Bachelor's,Senior Financial Analyst,12.0,3535000.0
+34.0,Male,Bachelor's,Senior Operations Coordinator,6.0,2247000.0
+28.0,Male,Bachelor's,Junior Operations Analyst,0.5,1353000.0
+50.0,Female,Master's,Senior HR Manager,20.0,4102000.0
+32.0,Male,Bachelor's,Junior Operations Analyst,3.0,1615000.0
+44.0,Male,PhD,Senior Data Engineer,14.0,3447000.0
+33.0,Male,Bachelor's,Senior Quality Assurance Analyst,7.0,2618000.0
+34.0,Male,Master's,Senior Software Engineer,10.0,2684000.0
+46.0,Male,Master's,VP of Finance,17.0,4713000.0
+45.0,Female,PhD,Senior Product Designer,15.0,3818000.0
+39.0,Female,Bachelor's,Senior Marketing Manager,12.0,3207000.0
+25.0,Male,Bachelor's,Customer Service Rep,1.0,1418000.0
+38.0,Female,Bachelor's,Senior Account Executive,12.0,2684000.0
+43.0,Male,Master's,Project Engineer,16.0,3273000.0
+25.0,Male,Bachelor's,Junior Accountant,0.0,1265000.0
+23.0,Male,Bachelor's,Junior Software Developer,0.0,1287000.0
+21.0,Male,Bachelor's,Junior Business Analyst,0.0,1375000.0
+50.0,Female,PhD,Director of Sales and Marketing,22.0,4407000.0
+34.0,Male,Bachelor's,Web Developer,7.0,2160000.0
+41.0,Male,Master's,Financial Manager,14.0,3993000.0
+37.0,Female,Master's,Digital Marketing Manager,8.0,2378000.0
+42.0,Female,PhD,Senior Consultant,15.0,3927000.0
+32.0,Female,Bachelor's,Event Coordinator,5.0,1462000.0
+48.0,Female,Master's,Director of Marketing,21.0,4451000.0
+49.0,Male,Master's,Director of Marketing,21.0,4407000.0
+31.0,Male,Bachelor's,Junior Project Manager,4.0,1855000.0
+23.0,Male,Bachelor's,Junior Accountant,0.0,1244000.0
+29.0,Male,Bachelor's,Junior Operations Analyst,2.5,1353000.0
+25.0,Male,Bachelor's,Junior Customer Support Specialist,0.0,1265000.0
+37.0,Female,Bachelor's,Senior Human Resources Coordinator,8.0,2116000.0
+48.0,Male,PhD,Senior Research Scientist,24.0,4713000.0
+40.0,Female,Bachelor's,Senior Sales Representative,13.0,2705000.0
+47.0,Male,PhD,Senior Data Analyst,17.0,4058000.0
+25.0,Female,Master's,Junior UX Designer,0.5,1462000.0
+44.0,Female,Master's,Senior Product Marketing Manager,15.0,3120000.0
+24.0,Male,Bachelor's,Junior Developer,1.5,1418000.0
+47.0,Female,Master's,Human Resources Director,18.0,4211000.0
+28.0,Male,Master's,Software Developer,2.0,2204000.0
+24.0,Male,Bachelor's,Junior Product Manager,0.0,1331000.0
+45.0,Male,Bachelor's,Operations Manager,18.0,3491000.0
+44.0,Female,PhD,Senior Data Engineer,16.0,4036000.0
+37.0,Male,Bachelor's,Project Manager,11.0,2684000.0
+50.0,Female,PhD,Director of Operations,21.0,4233000.0
+39.0,Female,Bachelor's,Administrative Assistant,10.0,1702000.0
+34.0,Male,Master's,Senior Software Developer,8.0,2815000.0
+33.0,Male,Master's,Senior Business Analyst,8.0,2531000.0
+46.0,Female,PhD,Senior Product Designer,15.0,3600000.0
+50.0,Female,Master's,Senior Financial Analyst,20.0,4036000.0
