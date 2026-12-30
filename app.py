@@ -2,7 +2,7 @@ import streamlit as st
 from pathlib import Path
 
 st.set_page_config(
-    page_title="PayRole | Workforce Intelligence",
+    page_title="PayRoll | Workforce Intelligence",
     page_icon="💼",
     layout="wide",
     initial_sidebar_state="expanded"
