@@ -19,7 +19,7 @@ st.sidebar.markdown(
     <div class="brand-wrap">
         <div class="brand-mark">P</div>
         <div>
-            <div class="brand-name">PayRole</div>
+            <div class="brand-name">PayRoll</div>
             <div class="brand-caption">WORKFORCE INTELLIGENCE</div>
         </div>
     </div>
